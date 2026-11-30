@@ -9,6 +9,8 @@
 
   const T = {
     tr: {
+      gorunum: "Görünüm", gIst: "İstasyon", gAlan: "Alansal", gIki: "İkisi",
+      alanNot: "Alansal görünüm istasyon değerlerinin ters mesafe ağırlıklı enterpolasyonudur (IDW); istasyon olmayan yerlerde tahmindir.",
       indeks: "İndeks", olcek: "Zaman ölçeği", ay: "ay", gosterim: "Gösterim",
       aySec: "Tek ay", degisim: "Kurak ay sıklığındaki değişim",
       yil: "Yıl", ayEt: "Ay", oynat: "Oynat", durdur: "Durdur",
@@ -22,6 +24,8 @@
       ipucu: "İpucu: alttaki grafikte bir aya tıklayarak haritayı o aya getirebilirsiniz.",
     },
     en: {
+      gorunum: "Display", gIst: "Stations", gAlan: "Surface", gIki: "Both",
+      alanNot: "The surface is an inverse-distance-weighted (IDW) interpolation of station values; between stations it is an estimate.",
       indeks: "Index", olcek: "Timescale", ay: "mo", gosterim: "View",
       aySec: "Single month", degisim: "Change in drought frequency",
       yil: "Year", ayEt: "Month", oynat: "Play", durdur: "Stop",
@@ -54,7 +58,7 @@
   const px = (lon) => (lon - LON0) * K * CX, py = (lat) => (LAT1 - lat) * K;
   const W = Math.ceil(px(44.9)) + 10, H = Math.ceil(py(35.7)) + 10;
 
-  const state = { indeks: "spei", olcek: 3, mod: "ay", yil: 2025, ay: 11 };
+  const state = { indeks: "spei", olcek: 3, mod: "ay", yil: 2025, ay: 11, gorunum: "ikisi" };
   const cache = {};
   let istasyonlar = null, sinirYol = "", timer = null;
 
@@ -74,6 +78,12 @@
         <button type="button" data-mod="ay">${T.aySec}</button>
         <button type="button" data-mod="degisim">${T.degisim}</button>
       </div>
+      <div class="ik-grup" role="group" aria-label="${T.gorunum}">
+        <span class="ik-etiket">${T.gorunum}</span>
+        <button type="button" data-gorunum="nokta">${T.gIst}</button>
+        <button type="button" data-gorunum="alan">${T.gAlan}</button>
+        <button type="button" data-gorunum="ikisi">${T.gIki}</button>
+      </div>
       <div class="ik-grup ik-yil">
         <label class="ik-etiket" for="ku-yil">${T.yil}</label>
         <input type="range" id="ku-yil" min="1965" max="2025" step="1" value="2025">
@@ -91,7 +101,7 @@
     <div class="ik-lejant" id="ku-lejant"></div>
     <h3 class="ik-grafik-baslik">${T.grafik}</h3>
     <div class="ik-grafik-kutu"><svg id="ku-grafik" viewBox="0 0 900 200" role="img" aria-label="${T.grafik}"></svg></div>
-    <p class="ik-not">${T.ipucu}</p>`;
+    <p class="ik-not">${T.ipucu} ${T.alanNot}</p>`;
 
   const $ = (s) => app.querySelector(s);
   const svg = $("#ku-harita"), grafik = $("#ku-grafik"), tip = $("#ku-tooltip");
@@ -111,6 +121,7 @@
     app.querySelectorAll("[data-indeks]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.indeks === state.indeks));
     app.querySelectorAll("[data-olcek]").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.olcek === state.olcek));
     app.querySelectorAll("[data-mod]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.mod === state.mod));
+    app.querySelectorAll("[data-gorunum]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.gorunum === state.gorunum));
     $("#ku-yil").value = state.yil; $("#ku-yil-deger").textContent = state.yil; $("#ku-ay").value = state.ay;
     const pasif = state.mod === "degisim";
     $(".ik-yil").classList.toggle("ik-pasif", pasif);
@@ -128,12 +139,20 @@
     const indeksAd = state.indeks.toUpperCase();
 
     let h = `<path class="ik-sinir" d="${sinirYol}"/>`;
+    const deg = (j) => (state.mod === "degisim" ? d.kurak_degisim[j] : satir[j]);
+    const boya = (v) => (state.mod === "degisim" ? degRenk(v) : SINIF_RENK[sinif(v / 10)]);
+    if (state.gorunum !== "nokta" && window.IklimAlan) {
+      const pts = [];
+      istasyonlar.forEach((s, j) => { const v = deg(j); if (v !== null && v !== undefined) pts.push([px(s.boylam), py(s.enlem), v]); });
+      h += window.IklimAlan.katman("ku-kirp", pts, boya, W, H, sinirYol, state.mod === "degisim" ? 2 : 1) + `<path class="ik-sinir-cizgi" d="${sinirYol}"/>`;
+    }
+    const kucuk = state.gorunum === "ikisi";
     istasyonlar.forEach((s, j) => {
       const x = px(s.boylam).toFixed(1), y = py(s.enlem).toFixed(1);
-      const v = state.mod === "degisim" ? d.kurak_degisim[j] : satir[j];
+      if (state.gorunum === "alan") { h += `<circle class="ik-gizli" cx="${x}" cy="${y}" r="5" data-j="${j}"/>`; return; }
+      const v = deg(j);
       if (v === null || v === undefined) { h += `<circle class="ik-bos" cx="${x}" cy="${y}" r="3.2" data-j="${j}"/>`; return; }
-      const fill = state.mod === "degisim" ? degRenk(v) : SINIF_RENK[sinif(v / 10)];
-      h += `<circle class="ik-nokta" cx="${x}" cy="${y}" r="5.4" fill="${fill}" data-j="${j}"/>`;
+      h += `<circle class="ik-nokta" cx="${x}" cy="${y}" r="${kucuk ? 2.2 : 5.4}" fill="${boya(v)}" data-j="${j}"/>`;
     });
     svg.innerHTML = h;
 
@@ -191,6 +210,7 @@
     if (b.dataset.indeks) state.indeks = b.dataset.indeks;
     else if (b.dataset.olcek) state.olcek = +b.dataset.olcek;
     else if (b.dataset.mod) state.mod = b.dataset.mod;
+    else if (b.dataset.gorunum) state.gorunum = b.dataset.gorunum;
     else if (b.id === "ku-oynat") { timer ? dur() : oynat(); return; }
     ciz();
   });

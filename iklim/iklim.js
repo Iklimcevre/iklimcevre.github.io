@@ -8,6 +8,8 @@
 
   const T = {
     tr: {
+      gorunum: "Görünüm", gIst: "İstasyon", gAlan: "Alansal", gIki: "İkisi",
+      alanNot: "Alansal görünüm istasyon değerlerinin ters mesafe ağırlıklı enterpolasyonudur (IDW); istasyon olmayan yerlerde tahmindir.",
       degisken: "Değişken", sicaklik: "Sıcaklık", yagis: "Yağış",
       donem: "Dönem", gosterim: "Gösterim", yil: "Tek yıl", egilim: "Eğilim 1965–2025",
       oynat: "Oynat", durdur: "Durdur",
@@ -26,6 +28,8 @@
       ipucu: "İpucu: alttaki grafikte bir yıla tıklayarak haritayı o yıla getirebilirsiniz.",
     },
     en: {
+      gorunum: "Display", gIst: "Stations", gAlan: "Surface", gIki: "Both",
+      alanNot: "The surface is an inverse-distance-weighted (IDW) interpolation of station values; between stations it is an estimate.",
       degisken: "Variable", sicaklik: "Temperature", yagis: "Precipitation",
       donem: "Period", gosterim: "View", yil: "Single year", egilim: "Trend 1965–2025",
       oynat: "Play", durdur: "Stop",
@@ -81,7 +85,7 @@
   const py = (lat) => (LAT1 - lat) * K;
   const W = Math.ceil(px(44.9)) + 10, H = Math.ceil(py(35.7)) + 10;
 
-  const state = { degisken: "sicaklik", donem: "yillik", mod: "yil", yil: 2025 };
+  const state = { degisken: "sicaklik", donem: "yillik", mod: "yil", yil: 2025, gorunum: "ikisi" };
   const cache = {};
   let istasyonlar = null, sinirYol = "", timer = null;
 
@@ -101,6 +105,12 @@
         <button type="button" data-mod="yil">${T.yil}</button>
         <button type="button" data-mod="egilim">${T.egilim}</button>
       </div>
+      <div class="ik-grup" role="group" aria-label="${T.gorunum}">
+        <span class="ik-etiket">${T.gorunum}</span>
+        <button type="button" data-gorunum="nokta">${T.gIst}</button>
+        <button type="button" data-gorunum="alan">${T.gAlan}</button>
+        <button type="button" data-gorunum="ikisi">${T.gIki}</button>
+      </div>
       <div class="ik-grup ik-yil">
         <label class="ik-etiket" for="ik-yil">${LANG === "tr" ? "Yıl" : "Year"}</label>
         <input type="range" id="ik-yil" min="1965" max="2025" step="1" value="2025">
@@ -116,7 +126,7 @@
     <div class="ik-lejant" id="ik-lejant"></div>
     <h3 class="ik-grafik-baslik">${T.ulusal}</h3>
     <div class="ik-grafik-kutu"><svg id="ik-grafik" viewBox="0 0 900 220" role="img" aria-label="${T.ulusal}"></svg></div>
-    <p class="ik-not">${T.ipucu}</p>`;
+    <p class="ik-not">${T.ipucu} ${T.alanNot}</p>`;
 
   const $ = (sel) => app.querySelector(sel);
   const svg = $("#ik-harita"), grafik = $("#ik-grafik"), tip = $("#ik-tooltip");
@@ -135,6 +145,7 @@
   function kontrolleriGuncelle() {
     app.querySelectorAll("[data-degisken]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.degisken === state.degisken));
     app.querySelectorAll("[data-mod]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.mod === state.mod));
+    app.querySelectorAll("[data-gorunum]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.gorunum === state.gorunum));
     $("#ik-donem").value = state.donem;
     $("#ik-yil").value = state.yil;
     $("#ik-yil-deger").textContent = state.yil;
@@ -151,14 +162,21 @@
 
     // Harita / map
     let h = `<path class="ik-sinir" d="${sinirYol}"/>`;
+    if (state.gorunum !== "nokta" && window.IklimAlan) {
+      const pts = [];
+      istasyonlar.forEach((s, j) => { const v = degerler[j]; if (v !== null && v !== undefined) pts.push([px(s.boylam), py(s.enlem), v]); });
+      h += window.IklimAlan.katman("ik-kirp", pts, (v) => renk(v, state), W, H, sinirYol) + `<path class="ik-sinir-cizgi" d="${sinirYol}"/>`;
+    }
+    const kucuk = state.gorunum === "ikisi";
     istasyonlar.forEach((s, j) => {
+      if (state.gorunum === "alan") { h += `<circle class="ik-gizli" cx="${px(s.boylam).toFixed(1)}" cy="${py(s.enlem).toFixed(1)}" r="5" data-j="${j}"/>`; return; }
       const v = degerler[j];
       const x = px(s.boylam).toFixed(1), y = py(s.enlem).toFixed(1);
       if (v === null || v === undefined) {
         h += `<circle class="ik-bos" cx="${x}" cy="${y}" r="3.2" data-j="${j}"/>`;
       } else {
         const sig = state.mod === "egilim" && d.anlamli[j];
-        h += `<circle class="ik-nokta${sig ? " ik-anlamli" : ""}" cx="${x}" cy="${y}" r="${state.mod === "egilim" && !sig ? 4.2 : 5.4}" fill="${renk(v, state)}" data-j="${j}"/>`;
+        h += `<circle class="ik-nokta${sig ? " ik-anlamli" : ""}" cx="${x}" cy="${y}" r="${kucuk ? (sig ? 3 : 2.2) : state.mod === "egilim" && !sig ? 4.2 : 5.4}" fill="${renk(v, state)}" data-j="${j}"/>`;
       }
     });
     svg.innerHTML = h;
@@ -223,6 +241,7 @@
     if (!b) return;
     if (b.dataset.degisken) state.degisken = b.dataset.degisken;
     else if (b.dataset.mod) state.mod = b.dataset.mod;
+    else if (b.dataset.gorunum) state.gorunum = b.dataset.gorunum;
     else if (b.dataset.yil) { state.yil = +b.dataset.yil; state.mod = "yil"; dur(); }
     else if (b.id === "ik-oynat") { timer ? dur() : oynat(); return; }
     ciz();
