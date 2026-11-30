@@ -9,7 +9,7 @@
   const T = {
     tr: {
       gorunum: "Görünüm", gIst: "İstasyon", gAlan: "Alansal", gIki: "İkisi",
-      alanNot: "Alansal görünüm istasyon değerlerinin ters mesafe ağırlıklı enterpolasyonudur (IDW); istasyon olmayan yerlerde tahmindir.",
+      alanNot: "Alansal görünüm, istasyon değerlerinden sıradan kriging ile üretilir (üstel variogram, her harita için ayrı uydurulur); istasyon olmayan yerlerde tahmindir ve rakımı hesaba katmaz.",
       degisken: "Değişken", sicaklik: "Sıcaklık", yagis: "Yağış",
       donem: "Dönem", gosterim: "Gösterim", yil: "Tek yıl", egilim: "Eğilim 1965–2025",
       oynat: "Oynat", durdur: "Durdur",
@@ -29,7 +29,7 @@
     },
     en: {
       gorunum: "Display", gIst: "Stations", gAlan: "Surface", gIki: "Both",
-      alanNot: "The surface is an inverse-distance-weighted (IDW) interpolation of station values; between stations it is an estimate.",
+      alanNot: "The surface is produced by ordinary kriging of station values (exponential variogram fitted separately for each map); between stations it is an estimate and does not account for elevation.",
       degisken: "Variable", sicaklik: "Temperature", yagis: "Precipitation",
       donem: "Period", gosterim: "View", yil: "Single year", egilim: "Trend 1965–2025",
       oynat: "Play", durdur: "Stop",

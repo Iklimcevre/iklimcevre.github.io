@@ -10,7 +10,7 @@
   const T = {
     tr: {
       gorunum: "Görünüm", gIst: "İstasyon", gAlan: "Alansal", gIki: "İkisi",
-      alanNot: "Alansal görünüm istasyon değerlerinin ters mesafe ağırlıklı enterpolasyonudur (IDW); istasyon olmayan yerlerde tahmindir.",
+      alanNot: "Alansal görünüm, istasyon değerlerinden sıradan kriging ile üretilir (üstel variogram, her harita için ayrı uydurulur); istasyon olmayan yerlerde tahmindir ve rakımı hesaba katmaz.",
       indeks: "İndeks", olcek: "Zaman ölçeği", ay: "ay", gosterim: "Gösterim",
       aySec: "Tek ay", degisim: "Kurak ay sıklığındaki değişim",
       yil: "Yıl", ayEt: "Ay", oynat: "Oynat", durdur: "Durdur",
@@ -25,7 +25,7 @@
     },
     en: {
       gorunum: "Display", gIst: "Stations", gAlan: "Surface", gIki: "Both",
-      alanNot: "The surface is an inverse-distance-weighted (IDW) interpolation of station values; between stations it is an estimate.",
+      alanNot: "The surface is produced by ordinary kriging of station values (exponential variogram fitted separately for each map); between stations it is an estimate and does not account for elevation.",
       indeks: "Index", olcek: "Timescale", ay: "mo", gosterim: "View",
       aySec: "Single month", degisim: "Change in drought frequency",
       yil: "Year", ayEt: "Month", oynat: "Play", durdur: "Stop",
@@ -144,7 +144,7 @@
     if (state.gorunum !== "nokta" && window.IklimAlan) {
       const pts = [];
       istasyonlar.forEach((s, j) => { const v = deg(j); if (v !== null && v !== undefined) pts.push([px(s.boylam), py(s.enlem), v]); });
-      h += window.IklimAlan.katman("ku-kirp", pts, boya, W, H, sinirYol, state.mod === "degisim" ? 2 : 1) + `<path class="ik-sinir-cizgi" d="${sinirYol}"/>`;
+      h += window.IklimAlan.katman("ku-kirp", pts, boya, W, H, sinirYol, state.mod === "degisim" ? 2 : 1.5) + `<path class="ik-sinir-cizgi" d="${sinirYol}"/>`;
     }
     const kucuk = state.gorunum === "ikisi";
     istasyonlar.forEach((s, j) => {

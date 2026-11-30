@@ -198,6 +198,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Trend 1965–2025:</strong> the long-term change at each station as a <strong>Sen’s slope</strong> per decade. Stations with a bold outline have a trend that is significant at 95% by the Mann-Kendall test.</li>
 <li><strong>Winter</strong> combines December of the previous year with January and February. For very dry periods with a normal below 5 mm, no percentage is computed; these stations are shown in grey.</li>
 <li>The <strong>Türkiye mean</strong> is the unweighted mean across stations.</li>
+<li>The <strong>surface view</strong> is produced by <strong>ordinary kriging</strong> of station values. For each map an empirical variogram is computed and an exponential model (nugget, sill, range) is fitted. In leave-one-out cross-validation, kriging gave lower errors than inverse-distance weighting. The surface does not account for elevation; in mountainous areas without stations, values are a rough estimate.</li>
 </ul>
 </section>
 </div>
