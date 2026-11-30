@@ -1,87 +1,311 @@
 [
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
+    "objectID": "climate-map.html",
+    "href": "climate-map.html",
+    "title": "Climate Map",
     "section": "",
-    "text": "The Climate and Environment Group brings together researchers from several universities. Team members and their email addresses are listed on the Team page.\nGeneral contact: Assoc. Prof. Dr. Musa Eşit Division of Hydraulics, Department of Civil Engineering Faculty of Engineering, Adıyaman University, Adıyaman, Türkiye mesit@adiyaman.edu.tr\nFor graduate study or collaboration, please get in touch by email."
+    "text": "Single year: how far temperature or precipitation at each station departed from the 1991–2020 normal in the selected year and period. Temperature is shown in °C, precipitation as a percentage of normal.\nTrend 1965–2025: the long-term change at each station as a Sen’s slope per decade. Stations with a bold outline have a trend that is significant at 95% by the Mann-Kendall test.\nWinter combines December of the previous year with January and February. For very dry periods with a normal below 5 mm, no percentage is computed; these stations are shown in grey.\nThe Türkiye mean is the unweighted mean across stations.\n\nData: Turkish State Meteorological Service (MGM), 189 stations, monthly total precipitation and mean temperature, 1965–2025. The site does not publish the raw measurements, only differences from normal and trends. Calculations by the Climate and Environment Group. Boundary: Natural Earth."
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
+    "objectID": "climate-map.html#what-the-map-shows",
+    "href": "climate-map.html#what-the-map-shows",
+    "title": "Climate Map",
     "section": "",
-    "text": "Published work by group members (last updated: November 2026). For an up-to-date list, see the group leader’s Google Scholar profile."
+    "text": "Single year: how far temperature or precipitation at each station departed from the 1991–2020 normal in the selected year and period. Temperature is shown in °C, precipitation as a percentage of normal.\nTrend 1965–2025: the long-term change at each station as a Sen’s slope per decade. Stations with a bold outline have a trend that is significant at 95% by the Mann-Kendall test.\nWinter combines December of the previous year with January and February. For very dry periods with a normal below 5 mm, no percentage is computed; these stations are shown in grey.\nThe Türkiye mean is the unweighted mean across stations.\n\nData: Turkish State Meteorological Service (MGM), 189 stations, monthly total precipitation and mean temperature, 1965–2025. The site does not publish the raw measurements, only differences from normal and trends. Calculations by the Climate and Environment Group. Boundary: Natural Earth."
   },
   {
-    "objectID": "publications.html#international-peer-reviewed-journal-articles",
-    "href": "publications.html#international-peer-reviewed-journal-articles",
-    "title": "Publications",
-    "section": "International peer-reviewed journal articles",
-    "text": "International peer-reviewed journal articles\n\nEşit M, Yaşa İ, Yüce Mİ, Değer İH (2027). Temperature-driven amplification of drought under shifting hydroclimatic regimes across Türkiye. Physics and Chemistry of the Earth, 145: 105032. doi:10.1016/j.pce.2026.105032\nEşit M, Yılmaz Y, Kalkan N (2026). Phenological regimes of Türkiye and the spatial structure of their climate sensitivity. Ecosystems, 29: 97. doi:10.1007/s10021-026-01122-7\nÜnsal İ, Kılıç Z, Şahan MF, Eşit M, Yalçın S (2026). Spatiotemporal variability of annual maximum snow depth and reassessment of design snow loads in northeastern Türkiye (1950–2023). Pure and Applied Geophysics. doi:10.1007/s00024-026-04156-z\nEşit M, Değer İH, Yüce Mİ, Yaşa İ, Akbaş E (2026). Introducing Rolling Window Innovative Trend Analysis (RW-ITA): a new method for identifying hidden trends in hydro-meteorological variables. Water Resources Management, 40: 462. doi:10.1007/s11269-026-04831-9\nHaas H, Eşit M, Kalin L, Lehrter J (2026). Ecohydrological trend detection in the Mobile Bay Watershed-AL using a rolling window Mann-Kendall test. Journal of Hydrology\nEşit M, Yüce Mİ, Yaşa İ, Değer İH (2025). Enhanced drought vulnerability in the Kızılırmak Basin: understanding the influence of climate models. Pure and Applied Geophysics, 182: 3813–3830. doi:10.1007/s00024-025-03788-x\nEşit M, Yüce Mİ, Yaşa İ, Değer İH (2025). Seasonal and annual precipitation characteristics of Türkiye and the influence of atmospheric-ocean interactions. Stochastic Environmental Research and Risk Assessment, 39(9): 4107–4124. doi:10.1007/s00477-025-03052-7\nDeğer İH, Yüce Mİ, Eşit M (2025). Determination of univariate, bivariate and conditional return periods of hydrological droughts using two-dimensional multivariate functions. Stochastic Environmental Research and Risk Assessment, 39: 5169–5193. doi:10.1007/s00477-025-03076-z\nDeğer İH, Yüce Mİ, Eşit M (2025). Spatio-temporal variability of hydrological drought and trends: implementation of classical and innovative approaches. Water Resources Management, 39: 5879–5910. doi:10.1007/s11269-025-04229-z\nDuan Y, Kumar S, Maruf M, Kavoo TM, Rangwala I, Richter JH, Glanville AA, King T, Eşit M, Raczka B, Raeder K (2025). Enhancing sub-seasonal soil moisture forecasts through land initialization. npj Climate and Atmospheric Science, 8: 100. doi:10.1038/s41612-025-00987-0\nYüce Mİ, Aytek A, Eşit M, Değer İH, Yaşa İ, Şimşek A, Uğur F (2025). Investigation of the meteorological and hydrological drought characteristics in Yeşilırmak Basin, Türkiye. Theoretical and Applied Climatology. doi:10.1007/s00704-025-05437-8\nAkbaş E, Çelik R, Eşit M, Değer İH (2025). Climate change impacts on hydrological and meteorological variables in Diyarbakır Province: trend analysis and machine learning-based drought forecasting. Theoretical and Applied Climatology. doi:10.1007/s00704-025-05533-9\nAcar R, Akbaş E, Köyceğiz C, Eşit M (2025). Rainfall trends in the transboundary Euphrates-Tigris River Basin. Environmental Earth Sciences. doi:10.1007/s12665-025-12480-1\nÇoban Ö, Eşit M, Yalçın S, Bozkurt F (2025). Better with fewer features: climate dynamics estimation for Van Lake basin using feature selection. Environmental Science and Pollution Research. doi:10.1007/s11356-025-36057-4\nEşit M, Yüce Mİ, Değer İH, Yaşa İ (2024). Trend and variability analysis in rainfall and temperature records over Van Province, Türkiye. Theoretical and Applied Climatology. doi:10.1007/s00704-023-04644-5\nÇoban Ö, Eşit M, Yalçın S (2024). ML-DPIE: comparative evaluation of machine learning methods for drought parameter index estimation: a case study of Türkiye. Natural Hazards. doi:10.1007/s11069-023-06233-1\nRobleh HB, Yüce Mİ, Eşit M, Değer İH (2024). Meteorological drought monitoring in Kızılırmak Basin, Türkiye. Environmental Earth Sciences, 83: 265. doi:10.1007/s12665-024-11550-0\nYüce Mİ, Değer İH, Eşit M (2023). Hydrological drought analysis of Yeşilırmak Basin of Turkey by streamflow drought index (SDI) and innovative trend analysis (ITA). Theoretical and Applied Climatology, 153: 1439–1462. doi:10.1007/s00704-023-04545-7\nDeğer İH, Eşit M, Yüce Mİ (2023). Univariate and bivariate hydrological drought frequency analysis by copula functions. Water Resources Management, 37: 4881–4907. doi:10.1007/s11269-023-03586-x\nEşit M, Yüce Mİ (2023). Copula-based bivariate drought severity and duration frequency analysis considering spatial–temporal variability in the Ceyhan Basin, Turkey. Theoretical and Applied Climatology, 151: 1113–1131. doi:10.1007/s00704-022-04317-9\nYalçın S, Eşit M, Çoban Ö (2023). A new deep learning method for meteorological drought estimation based-on standard precipitation evapotranspiration index. Engineering Applications of Artificial Intelligence. doi:10.1016/j.engappai.2023.106550\nEşit M, Çelik R, Akbaş E (2023). Spatial and temporal variation of meteorological parameters in the lower Tigris–Euphrates basin, Türkiye: application of non-parametric methods and an innovative trend approach. Water Science & Technology. doi:10.2166/wst.2023.116\nEşit M, Çelik R, Akbaş E (2023). Long-term meteorological and hydrological drought characteristics on the lower Tigris-Euphrates basin, Türkiye: relation, impact and trend. Environmental Earth Sciences. doi:10.1007/s12665-023-11182-w\nEşit M (2022). Investigation of innovative trend approaches (ITA with significance test and IPTA) comparing to the classical trend method of monthly and annual hydrometeorological variables: a case study of Ankara region, Turkey. Journal of Water and Climate Change. doi:10.2166/wcc.2022.356\nYüce Mİ, Eşit M, Kalaycıoğlu V (2022). Investigation of trends in extreme events: a case study of Ceyhan Basin, Turkey. Journal of Applied Water Engineering and Research. doi:10.1080/23249676.2022.2113462\nEşit M, Yüce Mİ (2022). Comprehensive evaluation of trend analysis of extreme drought events in the Ceyhan River Basin, Turkey. Meteorology Hydrology and Water Management (IMGW-PIB)\nYalçın S, Eşit M, Yüce Mİ (2022). Climatological parameters estimation based on artificial intelligence techniques with particle swarm optimization and deep neural networks. Journal of Universal Computer Science. https://lib.jucs.org/article/82370/\nEşit M, Kumar S, Pandey A, Lawrence DM, Rangwala I, Yeager S (2021). Seasonal to multi-year soil moisture drought forecasting. npj Climate and Atmospheric Science, 4: 16. doi:10.1038/s41612-021-00172-z\nYüce Mİ, Eşit M (2021). Drought monitoring in Ceyhan Basin, Turkey. Journal of Applied Water Engineering and Research. doi:10.1080/23249676.2021.1932616\nEriş E, Aksoy H, Önöz B, Çetin M, Yüce Mİ, Selek B, Aksu H, Burgan Hİ, Eşit M, Yıldırım I, Ünsal Karakuş E (2019). Frequency analysis of low flows in intermittent and non-intermittent rivers from hydrological basins in Turkey. Water Supply, 19(1): 30–39. doi:10.2166/ws.2018.051\nYüce Mİ, Eşit M, Karataş MÇ (2019). Hydraulic geometry analysis of Ceyhan River, Turkey. SN Applied Sciences. doi:10.1007/s42452-019-0800-1\nYüce Mİ, Eşit M, Muratoğlu A (2015). Determining hydraulic geometry parameters of Seyhan River. American Journal of Engineering, Technology and Society"
-  },
-  {
-    "objectID": "publications.html#national-peer-reviewed-journal-articles",
-    "href": "publications.html#national-peer-reviewed-journal-articles",
-    "title": "Publications",
-    "section": "National peer-reviewed journal articles",
-    "text": "National peer-reviewed journal articles\n\nYaşa İ, Yüce Mİ, Eşit M (2023). Homogeneity and change point detection analysis of seasonal and annual precipitation and temperature series Van, Türkiye. Yüzüncü Yıl Üniversitesi Fen Bilimleri Enstitüsü Dergisi, 28(3): 1012–1028. doi:10.53433/yyufbed.1204538\nAkbaş E, Çelik R, Eşit M (2023). Mann Kendall, Spearman Rho ve Yenilikçi Şen yöntemlerinin meteorolojik veriler kullanılarak karşılaştırılması: Batman bölgesi örneği. Yüzüncü Yıl Üniversitesi Fen Bilimleri Enstitüsü Dergisi, 28(1): 239–251. doi:10.53433/yyufbed.1165696\nDeğer İH, Yüce Mİ, Eşit M (2023). An investigation of hydrological drought characteristics in Kızılırmak Basin, Türkiye: impacts and trends. Bitlis Eren Üniversitesi Fen Bilimleri Dergisi, 12: 126–139. doi:10.17798/bitlisfen.1200742\nEşit M (2022). Determination of the most appropriate probability distribution models for the meteorological variables. Bitlis Eren Üniversitesi Fen Bilimleri Dergisi. doi:10.17798/bitlisfen.1168077\nYüce Mİ, Aksoy H, Aytek A, Eşit M, Uğur F, Yaşa İ, Şimşek A, Değer İH (2022). SPI ve SPEI ile Samsun ili kuraklık analizi. Kahramanmaraş Sütçü İmam Üniversitesi Mühendislik Bilimleri Dergisi. http://jes.ksu.edu.tr/en/pub/issue/72473/1108663\nEşit M, Yüce Mİ (2022). Çok değişkenli kuraklık frekans analizi ve risk değerlendirmesi: Kahramanmaraş örneği. Doğal Afetler ve Çevre Dergisi, 8: 368–382. doi:10.21324/dacd.1066958\nEşit M, Yüce Mİ (2021). Kopula yöntemi ile Osmaniye bölgesinin iki değişkenli kuraklık frekans analizi. Academic Platform Journal of Engineering and Science. doi:10.21541/apjes.728959\nYüce Mİ, Eşit M (2020). Ceyhan Havzasının kuraklık risk haritasının SPI ve SPEI metotları ile belirlenmesi. Su Kaynakları. https://dergipark.org.tr/en/download/article-file/1077339\nAksoy H, Eriş E, Önöz B, Çetin M, Yüce Mİ, Selek B, Aksu H, Burgan Hİ, Eşit M, Yıldırım I, Ünsal Karakuş E (2018). Düşük akımların frekans analizi ve çevresel akış ile ilişkisi. Dicle Üniversitesi Mühendislik Fakültesi Mühendislik Dergisi, 9(1): 503–514. https://dergipark.org.tr/tr/pub/dumf/issue/36316/413054\nYüce Ş, Ercan B, Eşit M, Ünsal M, Yüce Mİ (2018). Seyhan Havzası yağış verilerinin eğilim analizi. İklim Değişikliği ve Çevre. http://dergipark.gov.tr/idec/issue/39582/450998"
-  },
-  {
-    "objectID": "publications.html#book-chapter",
-    "href": "publications.html#book-chapter",
-    "title": "Publications",
-    "section": "Book chapter",
-    "text": "Book chapter\n\nRobleh HB, Yüce Mİ, Eşit M, Değer İH (2024). Meteorological drought analysis in Kızılırmak Basin, Türkiye. In: International Conference on Water Problems in Mediterranean Countries, Environmental Earth Sciences serisi, Springer, ss. 97–108. doi:10.1007/978-3-031-65960-7_8"
-  },
-  {
-    "objectID": "publications.html#conference-papers",
-    "href": "publications.html#conference-papers",
-    "title": "Publications",
-    "section": "Conference papers",
-    "text": "Conference papers\n\nEşit M, Yüce Mİ, Değer İH, Yaşa İ (2026). Kayan pencereli Mann-Kendall ve yenilikçi eğilim analizi yöntemlerinin ortak anlamlılık çatısı altında karşılaştırılması: Van, Ağrı ve Iğdır örneği. 13th National Hydrology Congress, Gebze Technical University, 14–17 October 2026 (Paper No. 132, accepted with minor revision)\nDeğer İH, Yüce Mİ, Eşit M (2025). Developing relationships for hydrological drought characteristics by copula functions. 4th Global Summit on Advances in Earth Science and Climate Change\nDeğer İH, Yüce Mİ, Eşit M (2023). Hydrological drought analysis of Euphrates Basin, Türkiye using specific streamflow stations. 4th International Cappadocia Scientific Research Congress\nYüce Mİ, Aksoy H, Aytek A, Eşit M, Yaşa İ, Şimşek A, Değer İH, Uğur F (2022). Kuraklık parametreleri için SPI ve SPEI indislerini kullanarak uygun dağılımların hesaplanması. 11. Ulusal Hidroloji Kongresi\nYüce Mİ, Aksoy H, Aytek A, Eşit M, Şimşek A, Uğur F, Yaşa İ, Değer İH (2022). Meteorolojik kuraklık değerlendirmesi için SPI, SPEI ve RDI indislerinin karşılaştırılması. 11. Ulusal Hidroloji Kongresi\nDeğer İH, Yüce Mİ, Aytek A, Eşit M (2022). Akım kuraklık indeksine (AKİ) dayalı hidrolojik kuraklık analizi: Yeşilırmak Havzası örneği. 11. Ulusal Hidroloji Kongresi\nDeğer İH, Yüce Mİ, Aytek A, Eşit M, Uğur F (2022). Gaziantep ili için yağış şiddet-süre-tekerrür eğrilerinin tespiti. 11. Ulusal Hidroloji Kongresi\nDeğer İH, Yüce Mİ, Eşit M (2022). Hydrological drought analysis by streamflow drought index and innovative trend analysis: a case study of Kızılırmak Basin of Turkey. 4th International Conference on Applied Engineering and Natural Sciences (abstract)\nYüce Mİ, Eşit M, Yaşa İ (2022). Homogeneity analysis and change point detection of seasonal and annual precipitation and temperature series: a case study of Van. International Eurasian Climate Change Congress (abstract)\nEşit M (2022). Adıyaman ilinin meteoroloji verilerinin Mann-Kendall ve yenilikçi Şen yöntemi ile analizi. International Korkut Ata Scientific Researches Conference\nYüce Mİ, Aksoy H, Önöz B, Çetin M, Eriş E, Eşit M, Burgan Hİ, Kalaycıoğlu V (2019). İklim değişikliğinin yağışlar üzerine etkisi: Kahramanmaraş ve Osmaniye örneği. 10. Ulusal Hidroloji Kongresi\nAksoy H, Çetin M, Önöz B, Yüce Mİ, Eriş E, Selek B, Aksu H, Burgan Hİ, Çavuş Y, Eşit M, Orta S (2019). Frekans analizi ile kritik kuraklık şiddet-süre-frekans eğrilerinin elde edilmesi. 10. Ulusal Hidroloji Kongresi\nAksoy H, Önöz B, Çetin M, Yüce Mİ, Eriş E, Selek B, Aksu H, Burgan Hİ, Eşit M, Orta S, Çavuş Y (2018). Edirne için kuraklık şiddet-süre-frekans eğrileri. Ulusal Hidrojeoloji ve Su Kaynakları Sempozyumu (HİDRO 2018)\nAksoy H, Eriş E, Çetin M, Önöz B, Yüce Mİ, Selek B, Aksu H, Burgan Hİ, Eşit M (2018). Gediz Havzasında kuraklık analizi. Uluslararası Katılımlı TUJJB Bilimsel Kongresi\nÇetin M, Aksoy H, Önöz B, Eriş E, Yüce Mİ, Selek B, Aksu H, Burgan Hİ, Eşit M, Çavuş Y, Orta S (2018). Deriving accumulated precipitation deficits from drought severity-duration-frequency curves: a case study in Adana Province, Turkey. 1st International Congress on Agricultural Structures and Irrigation\nAksoy H, Önöz B, Çetin M, Yüce Mİ, Eriş E, Selek B, Aksu H, Burgan Hİ, Eşit M, Orta S, Çavuş Y (2018). SPI-based drought severity-duration-frequency analysis. 13th International Congress on Advances in Civil Engineering (ACE 2018)\nYüce Mİ, Eşit M, Ercan B (2018). A relationship between flow discharge, sediment discharge and sub-basin areas in Ceyhan catchment. 13th International Congress on Advances in Civil Engineering\nYüce Ş, Ercan B, Eşit M, Yüce Mİ, Ünsal M (2018). Seyhan Havzası yağış verilerinin eğilim analizi. Uluslararası Su ve Çevre Kongresi\nAksoy H, Eriş E, Önöz B, Çetin M, Yüce Mİ, Selek B, Burgan Hİ, Ucan M, Eşit M, Kayan G, Çaylak E, Aksu H (2017). Frequency analysis of low flows. IWA 2nd Regional Symposium on Water, Wastewater and Environment\nAksoy H, Eriş E, Önöz B, Çetin M, Yüce Mİ, Selek B, Aksu H, Burgan Hİ, Yıldırım I, Eşit M, Ünsal Karakuş E (2017). Kuruyan akarsularda düşük akımların frekans analizi. IX. Ulusal Hidroloji Kongresi\nMuratoğlu A, Yüce Mİ, Eşit M (2016). Foil generation inspiring from nature. International Conference on Natural Science and Engineering\nYüce Mİ, Muratoğlu A, Yüce Ş, Eşit M (2016). Gaziantep ilinin gelecekteki ihtiyacını karşılamak üzere Göksu Havzasından su temini. International Symposium of Water and Wastewater Management\nYüce Mİ, Eşit M, Muratoğlu A (2016). A relationship between basin area and average discharge: a case study for Turkey. International Science and Technology Conference\nEşit M, Yüce Mİ, Muratoğlu A (2015). Assessment hydraulic geometry of Seyhan River for downstream modelling. 3rd International Symposium on Innovative Technologies in Engineering and Science\nPala M, Tekin ÖF, Eşit M (2015). Yumuşak kat düzensizliğine sahip bitişik nizam binaların deprem kaynaklı çarpışma analizi. 3rd International Symposium on Innovative Technologies in Engineering and Science"
-  },
-  {
-    "objectID": "consulting.html",
-    "href": "consulting.html",
-    "title": "Consulting",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Climate and Environment Group",
     "section": "",
-    "text": "Our team brings the experience of 68 published studies on drought, hydrology and climate change, and of projects funded by TÜBİTAK and universities, to organizations. We produce analyses and reports based on measured data, using the same methods we use in peer-reviewed work."
+    "text": "Drought · Climate Change · Water Resources\nClimate and Environment Group\nWe are a multi-university research group working on drought, climate change and water resources using station and gridded data.\nOur projects Publications"
   },
   {
-    "objectID": "consulting.html#what-we-can-work-on",
-    "href": "consulting.html#what-we-can-work-on",
-    "title": "Consulting",
-    "section": "What we can work on",
-    "text": "What we can work on\n\n\nDrought risk\nMeteorological and hydrological drought analysis for a province, basin or facility; drought severity, duration and return periods; drought risk maps.\n\n\nWater resources and streamflow\nLow- and high-flow analysis, low-flow frequency analysis, and hydrological inputs for water supply and environmental flow assessments.\n\n\nFloods and extreme rainfall\nIntensity-duration-frequency curves, trend analysis of extreme rainfall, and assessment of transitions between drought and flood.\n\n\nClimate change impact\nFuture precipitation, temperature and drought conditions for a region or investment using CMIP6 scenarios; long-term trend analysis.\n\n\nAgriculture and soil moisture\nAgricultural drought monitoring with soil moisture and vegetation data, flash drought risk, and analyses for irrigation planning.\n\n\nData and forecasting models\nCompiling and validating station, satellite and reanalysis data (MGM, ERA5-Land, GLEAM, CHIRPS); machine learning-based forecasting models."
+    "objectID": "index.html#research-areas",
+    "href": "index.html#research-areas",
+    "title": "Climate and Environment Group",
+    "section": "Research areas",
+    "text": "Research areas\n\n\nDrought analysis\nSPI and SPEI indices, drought event duration, severity and intensity, multivariate (copula) frequency analysis.\n\n\nTrends and variability\nTrend detection in precipitation, temperature and streamflow series with Mann-Kendall, Sen’s slope, innovative trend analysis (ITA, IPTA) and rolling-window RW-ITA.\n\n\nClimate projections\nRegional assessments using CMIP6 scenarios, ERA5 reanalysis and CHIRPS precipitation.\n\n\nSoil moisture and streamflow\nFlash drought, soil moisture and vegetation response; low/high flows and drought–flood transitions."
   },
   {
-    "objectID": "consulting.html#who-we-work-with",
-    "href": "consulting.html#who-we-work-with",
-    "title": "Consulting",
-    "section": "Who we work with",
-    "text": "Who we work with\n\n\n\n\n\n\n\nSector\nExample need\n\n\n\n\nMunicipalities and water utilities\nDrought risk for drinking water sources; rainfall curves for stormwater infrastructure\n\n\nAgriculture and food companies\nDrought frequency in production regions and the possible effect of climate change on yields\n\n\nEnergy (hydro, solar, wind)\nStreamflow and rainfall trends, long-term water potential\n\n\nInsurance and finance\nReturn periods of droughts and extreme rainfall, climate risk reporting\n\n\nConstruction and engineering firms\nHydrological and climate baseline reports for project sites\n\n\nDevelopment agencies and public bodies\nScientific support for regional drought action plans"
+    "objectID": "index.html#how-is-türkiyes-climate-changing",
+    "href": "index.html#how-is-türkiyes-climate-changing",
+    "title": "Climate and Environment Group",
+    "section": "How is Türkiye’s climate changing?",
+    "text": "How is Türkiye’s climate changing?\nExplore on an interactive map how far temperature and precipitation at 189 weather stations have departed from the 1991–2020 normal since 1965, by year, season and month.\nOpen the climate map"
   },
   {
-    "objectID": "consulting.html#what-we-deliver",
-    "href": "consulting.html#what-we-deliver",
-    "title": "Consulting",
-    "section": "What we deliver",
-    "text": "What we deliver\n\nTechnical report: data, methods, findings and recommendations, ready for your decision process.\nMaps and charts: drought risk maps, trend charts, return-period curves.\nData sets: cleaned and documented data used and produced in the analysis.\nPresentations and training: presenting findings to your team; hands-on training on drought indices and trend analysis.\nJoint projects: preparing and running joint proposals for TÜBİTAK, development agency and EU calls."
+    "objectID": "index.html#consulting-for-organizations",
+    "href": "index.html#consulting-for-organizations",
+    "title": "Climate and Environment Group",
+    "section": "Consulting for organizations",
+    "text": "Consulting for organizations\nWe prepare drought risk, streamflow and extreme rainfall analyses and climate change impact reports for municipalities, water utilities, and agriculture, energy and insurance companies.\nOur consulting services"
   },
   {
-    "objectID": "consulting.html#how-we-work",
-    "href": "consulting.html#how-we-work",
-    "title": "Consulting",
-    "section": "How we work",
-    "text": "How we work\n\nInitial meeting: we discuss your needs and the data you have.\nScope and proposal: we propose the method, deliverables and timeline in writing.\nAnalysis: we compile the data, run the analyses and share interim results with you.\nReport and presentation: we deliver the results as a report and present them to your team."
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Climate and Environment Group",
+    "section": "News",
+    "text": "News\n\nNovember 2026: At the YÖK pavilion at COP31, Assoc. Prof. Dr. İbrahim Halil Deger presented our TÜBİTAK 1002-A flash drought study. Blog post\nNovember 2026: At COP31 (Antalya, 9–20 November 2026), we presented the findings of our BAP project on low-flow trends in the Yeşilırmak Basin as a poster at the YÖK pavilion. Blog post\nNovember 2026: Our paper showing that the rise in drought frequency in Türkiye comes mainly from warming-driven evaporative demand was published in Physics and Chemistry of the Earth. Blog post\nNovember 2026: Our project on univariate and bivariate meteorological drought risk maps of Southeastern Anatolia using two-dimensional copula functions, led by Assoc. Prof. Dr. İbrahim Halil Deger, was awarded 300,000 TL by the Hasan Kalyoncu University Scientific Research Projects (BAP) programme. Blog post\nNovember 2026: Our study “Increasing Flash Drought Frequency over Türkiye: A 61-Year Growing-Season Climatology (1965–2025)”, which presents findings from our TÜBİTAK 1002-A flash drought project, was accepted for presentation at the YÖK pavilion at COP31. It shows that growing-season flash drought frequency in Türkiye rose by 27.5% between 1965–1994 and 1995–2025. Blog post\nNovember 2026: Our paper on the phenological regimes of Türkiye and their climate sensitivity was published in Ecosystems. Blog post\nNovember 2026: Our paper on annual maximum snow depth and a reassessment of design snow loads in northeastern Türkiye was published in Pure and Applied Geophysics. Blog post\nNovember 2026: According to Scopus, our work is linked to six Sustainable Development Goals. Blog post\nOctober 2026: Our paper comparing rolling-window Mann-Kendall and innovative trend analysis methods was accepted for the 13th National Hydrology Congress (Gebze Technical University, 14–17 October 2026).\nAugust 2026: Our TÜBİTAK 1002-A project on flash droughts in Türkiye using GLEAM soil moisture and the SPEI has started. Projects\n2026: Our paper introducing Rolling Window Innovative Trend Analysis (RW-ITA) was published in Water Resources Management. doi:10.1007/s11269-026-04831-9"
   },
   {
-    "objectID": "consulting.html#contact",
-    "href": "consulting.html#contact",
-    "title": "Consulting",
-    "section": "Contact",
-    "text": "Contact\nFor consulting enquiries: Assoc. Prof. Dr. Musa Eşit, mesit@adiyaman.edu.tr"
+    "objectID": "team.html",
+    "href": "team.html",
+    "title": "Team",
+    "section": "",
+    "text": "Group Leader\nAdıyaman University Drought, trend analysis and copula methods mesit@adiyaman.edu.tr · Google Scholar\n\n\n\n\n\n\nProfessor\nGaziantep University yuce@gantep.edu.tr\n\n\n\n\n\n\nAssociate Professor\nHasan Kalyoncu University ibrahim.deger@hku.edu.tr\n\n\n\n\n\n\nResearch Assistant\nOndokuz Mayıs University islam.yasa@omu.edu.tr"
+  },
+  {
+    "objectID": "team.html#members",
+    "href": "team.html#members",
+    "title": "Team",
+    "section": "",
+    "text": "Group Leader\nAdıyaman University Drought, trend analysis and copula methods mesit@adiyaman.edu.tr · Google Scholar\n\n\n\n\n\n\nProfessor\nGaziantep University yuce@gantep.edu.tr\n\n\n\n\n\n\nAssociate Professor\nHasan Kalyoncu University ibrahim.deger@hku.edu.tr\n\n\n\n\n\n\nResearch Assistant\nOndokuz Mayıs University islam.yasa@omu.edu.tr"
+  },
+  {
+    "objectID": "methods.html",
+    "href": "methods.html",
+    "title": "Methods",
+    "section": "",
+    "text": "SPI (Standardized Precipitation Index) and SPEI (Standardized Precipitation-Evapotranspiration Index). We track precipitation deficits and the effect of temperature at different time scales (e.g. 3, 6 and 12 months), and use rolling-window SPI/SPEI to study how drought regimes change.\n\n\n\nWe identify drought at streamflow gauging stations with the SDI (Streamflow Drought Index) and study low and high flows and transitions between drought and flood.\n\n\n\nWe detect flash droughts that develop within weeks using soil moisture data, validate them with the SPEI, and assess their effects on vegetation."
+  },
+  {
+    "objectID": "methods.html#drought-indices",
+    "href": "methods.html#drought-indices",
+    "title": "Methods",
+    "section": "",
+    "text": "SPI (Standardized Precipitation Index) and SPEI (Standardized Precipitation-Evapotranspiration Index). We track precipitation deficits and the effect of temperature at different time scales (e.g. 3, 6 and 12 months), and use rolling-window SPI/SPEI to study how drought regimes change.\n\n\n\nWe identify drought at streamflow gauging stations with the SDI (Streamflow Drought Index) and study low and high flows and transitions between drought and flood.\n\n\n\nWe detect flash droughts that develop within weeks using soil moisture data, validate them with the SPEI, and assess their effects on vegetation."
+  },
+  {
+    "objectID": "methods.html#drought-events-and-frequency-analysis",
+    "href": "methods.html#drought-events-and-frequency-analysis",
+    "title": "Methods",
+    "section": "Drought events and frequency analysis",
+    "text": "Drought events and frequency analysis\nWe describe each drought event by its duration, severity, intensity and peak. Because duration and severity are linked, we use copula functions for bivariate frequency analysis and compute univariate, bivariate and conditional return periods. From these we produce basin-scale drought risk maps."
+  },
+  {
+    "objectID": "methods.html#trend-and-change-analysis",
+    "href": "methods.html#trend-and-change-analysis",
+    "title": "Methods",
+    "section": "Trend and change analysis",
+    "text": "Trend and change analysis\n\n\n\n\n\n\n\nMethod\nWhat we use it for\n\n\n\n\nMann-Kendall and Spearman’s rho\nStatistical significance of a trend\n\n\nSen’s slope\nMagnitude of a trend (units per year)\n\n\nInnovative trend analysis (ITA, IPTA)\nSeparate trends in low, medium and high values\n\n\nRolling-window ITA (RW-ITA)\nDetecting hidden trends whose direction changes over time\n\n\nHomogeneity and change-point tests\nFinding breaks and abrupt shifts in a series\n\n\n\nRW-ITA was developed by our group: Eşit et al. (2026), Water Resources Management."
+  },
+  {
+    "objectID": "methods.html#machine-learning-and-forecasting",
+    "href": "methods.html#machine-learning-and-forecasting",
+    "title": "Methods",
+    "section": "Machine learning and forecasting",
+    "text": "Machine learning and forecasting\nWe use artificial neural networks, deep learning and feature selection to estimate climate parameters and drought indices. We also work on seasonal to multi-year forecasting of soil moisture drought."
+  },
+  {
+    "objectID": "methods.html#data-sources",
+    "href": "methods.html#data-sources",
+    "title": "Methods",
+    "section": "Data sources",
+    "text": "Data sources\n\n\n\nSource\nData\n\n\n\n\nTurkish State Meteorological Service (MGM)\nPrecipitation and temperature at weather stations\n\n\nDSİ / EİE\nDaily discharge at streamflow gauging stations\n\n\nERA5 / ERA5-Land\nHourly and monthly reanalysis\n\n\nGLEAM\nSatellite-based soil moisture and evaporation\n\n\nCHIRPS\nMerged satellite and station precipitation\n\n\nCMIP6\nFuture climate scenarios"
+  },
+  {
+    "objectID": "blog/2026-10-10-welcome/index.html",
+    "href": "blog/2026-10-10-welcome/index.html",
+    "title": "Welcome to the Climate and Environment Group blog",
+    "section": "",
+    "text": "The Climate and Environment Group has launched its website and blog. We are researchers from several universities working on drought, climate change and water resources.\nOn this blog we will share:\n\nNew publications: short, non-technical summaries of what our papers found.\nProjects: updates from our ongoing projects, such as the TÜBİTAK 1002-A flash drought project that started in August 2026.\nMethod notes: practical lessons from working with SPI/SPEI, copula analysis and innovative trend analysis (ITA, RW-ITA).\nEvents: congresses, seminars and announcements for students.\n\nFor questions or collaboration, please reach us via the Contact page."
+  },
+  {
+    "objectID": "blog/2026-11-28-cop31-yesilirmak/index.html",
+    "href": "blog/2026-11-28-cop31-yesilirmak/index.html",
+    "title": "We were at COP31: low flows in the Yeşilırmak Basin",
+    "section": "",
+    "text": "At COP31 (Antalya, 9–20 November 2026), we presented findings from our Yeşilırmak project, funded by Adıyaman University BAP (MÜFMAP/2026-0001), as a digital poster at the pavilion of Türkiye’s Council of Higher Education (YÖK).\nPoster: Determination of Temporal and Spatial Trends in Low Flows in the Yeşilırmak Basin: The Effect of Short- and Long-Term Persistence\nAuthors: Musa Eşit, İslam Yaşa, Mehmet İshak Yüce, İbrahim Halil Deger"
+  },
+  {
+    "objectID": "blog/2026-11-28-cop31-yesilirmak/index.html#what-the-poster-showed",
+    "href": "blog/2026-11-28-cop31-yesilirmak/index.html#what-the-poster-showed",
+    "title": "We were at COP31: low flows in the Yeşilırmak Basin",
+    "section": "What the poster showed",
+    "text": "What the poster showed\nWe analyzed 1-, 3-, 7-, 30- and 90-day annual minimum flows at 15 gauging stations (1954–2019) in the 36,114 km² Yeşilırmak Basin, testing trends with Mann-Kendall (with Sen’s slope), Spearman’s rho, ITA and Wilcoxon. Data came from DSİ and EİE.\n\nLow flows are mostly decreasing: across 75 station–duration combinations, Mann-Kendall found 24 significant decreases and 7 significant increases; 9 of 15 stations show a net decrease.\nSharpest decline at short durations: the decrease is strongest in the 1- to 7-day minima.\nSpatially heterogeneous: some stations decrease consistently across most windows, while others show increases.\nHigh flows declined more: annual maximum flows showed 24 decreases and no Mann-Kendall increase, with 12 of 15 stations net decreasing. The decline in low flows is milder."
+  },
+  {
+    "objectID": "blog/2026-11-28-cop31-yesilirmak/index.html#whats-next",
+    "href": "blog/2026-11-28-cop31-yesilirmak/index.html#whats-next",
+    "title": "We were at COP31: low flows in the Yeşilırmak Basin",
+    "section": "What’s next",
+    "text": "What’s next\nThese counts assume independent annual values. Serial correlation and long-term persistence can overstate significance, so next we will apply Mann-Kendall tests corrected for these effects.\nFor more on the project, see our Projects page."
+  },
+  {
+    "objectID": "blog/2026-11-12-flash-drought-cop31/index.html",
+    "href": "blog/2026-11-12-flash-drought-cop31/index.html",
+    "title": "Flash droughts are increasing in Türkiye: presented at COP31",
+    "section": "",
+    "text": "Our study presenting the first results of our flash drought project, supported by TÜBİTAK under the 1002-A programme (Grant No. 126Y252), was accepted for presentation at the YÖK pavilion at COP31.\nStudy: Increasing Flash Drought Frequency over Türkiye: A 61-Year Growing-Season Climatology (1965–2025)\nAuthors: İbrahim Halil Deger, Musa Eşit, İslam Yaşa, Mehmet İshak Yüce, Sercan Yalçın"
+  },
+  {
+    "objectID": "blog/2026-11-12-flash-drought-cop31/index.html#presentation-at-cop31",
+    "href": "blog/2026-11-12-flash-drought-cop31/index.html#presentation-at-cop31",
+    "title": "Flash droughts are increasing in Türkiye: presented at COP31",
+    "section": "Presentation at COP31",
+    "text": "Presentation at COP31\nUpdate, 28 November 2026: Assoc. Prof. Dr. İbrahim Halil Deger presented the study at the YÖK pavilion at COP31, held in Antalya on 9–20 November 2026.\n\n\n\n\n\n\n\n\n\nAssoc. Prof. Dr. İbrahim Halil Deger presenting the poster to visitors at the YÖK pavilion\n\n\n\n\n\n\n\nCOP31 Antalya"
+  },
+  {
+    "objectID": "blog/2026-11-12-flash-drought-cop31/index.html#what-is-a-flash-drought",
+    "href": "blog/2026-11-12-flash-drought-cop31/index.html#what-is-a-flash-drought",
+    "title": "Flash droughts are increasing in Türkiye: presented at COP31",
+    "section": "What is a flash drought?",
+    "text": "What is a flash drought?\nA conventional drought develops slowly over months. In a flash drought, soil moisture drops rapidly within a few weeks. During the growing season this is a serious threat to crops and vegetation."
+  },
+  {
+    "objectID": "blog/2026-11-12-flash-drought-cop31/index.html#what-we-found",
+    "href": "blog/2026-11-12-flash-drought-cop31/index.html#what-we-found",
+    "title": "Flash droughts are increasing in Türkiye: presented at COP31",
+    "section": "What we found",
+    "text": "What we found\nWe analyzed ERA5-Land root-zone soil moisture (0–100 cm) for April–September of 1965–2025 across 8,085 land cells in Türkiye.\n\nFlash drought frequency rose by 27.5%: from 0.210 events per year in 1965–1994 to 0.268 in 1995–2025. The increase is statistically significant (Mann-Kendall Z = 2.61, p = 0.009).\nMost frequent in Eastern Anatolia and the Black Sea: 0.53 events per year in Eastern Anatolia and 0.34 in the Black Sea region; least frequent in the Southeast (0.08) and the Aegean (0.10).\nSignificant increases in the west and south: Marmara (+95%), Southeast (+51%), Central Anatolia (+61%), Aegean (+12%) and Mediterranean (+16%). Changes in Eastern Anatolia and the Black Sea are not significant.\nHeat-driven events are increasing: heat-driven flash droughts (Z = 3.97) and compound hot-and-dry events (Z = 3.25) increased significantly. Events caused only by a precipitation deficit show no significant increase.\nConsistent with station data: at 190 MGM stations, SPEI-1 indicated drought at the onset of 65% of flash droughts and 96% of compound events, compared with 53% in randomly chosen years.\n\n\n\n\nThe poster we presented at COP31"
+  },
+  {
+    "objectID": "blog/2026-11-12-flash-drought-cop31/index.html#conclusion",
+    "href": "blog/2026-11-12-flash-drought-cop31/index.html#conclusion",
+    "title": "Flash droughts are increasing in Türkiye: presented at COP31",
+    "section": "Conclusion",
+    "text": "Conclusion\nThe increase in flash droughts coincides with rising temperature and vapour pressure deficit (VPD). This study did not separate natural and human contributions.\nFor more on the project, see our Projects page."
+  },
+  {
+    "objectID": "blog/2026-11-28-temperature-drought/index.html",
+    "href": "blog/2026-11-28-temperature-drought/index.html",
+    "title": "Drought is increasing even without less rain: the role of temperature",
+    "section": "",
+    "text": "In a warming world, droughts can become more frequent even if precipitation does not change, because higher temperatures raise the amount of water the atmosphere draws from soil and plants: the evaporative demand. In our new paper in Physics and Chemistry of the Earth, we measured how large this effect is in Türkiye."
+  },
+  {
+    "objectID": "blog/2026-11-28-temperature-drought/index.html#how-we-did-it",
+    "href": "blog/2026-11-28-temperature-drought/index.html#how-we-did-it",
+    "title": "Drought is increasing even without less rain: the role of temperature",
+    "section": "How we did it",
+    "text": "How we did it\nWe used data from 189 MGM stations for 1965–2025 and computed the frequency of drought months with two indices:\n\nSPI: based on precipitation only.\nSPEI: also accounts for potential evapotranspiration (PET), i.e. evaporative demand.\n\nWe compared the two at 1-, 3- and 12-month timescales with 1965–1994 as the reference period, tested trends with a variance-corrected Mann-Kendall test, and expressed results as shares of the national area using Thiessen polygons. To isolate the effect of temperature, we also computed a counterfactual SPEI in which PET is fixed at its reference climatology."
+  },
+  {
+    "objectID": "blog/2026-11-28-temperature-drought/index.html#what-we-found",
+    "href": "blog/2026-11-28-temperature-drought/index.html#what-we-found",
+    "title": "Drought is increasing even without less rain: the role of temperature",
+    "section": "What we found",
+    "text": "What we found\n\nTemperature rose over 98% of the country, with a change year of 1998 at most stations.\nPrecipitation-based drought barely increased; drought that counts evaporation increased widely: SPI drought frequency rose over only 3–13% of the area, SPEI drought frequency over 53–80%.\nThe difference points the same way everywhere: the drought driver index (ΔZ), which measures the gap between the two, was positive over 92–93% of the area and in every region, season and timescale.\nThe contribution of evaporative demand grew: in the counterfactual analysis, the PET contribution increased significantly over 67–75% of the area. The same precipitation yields more drought months under higher PET.\nThe result does not depend on the PET method: the sign of ΔZ was the same with Hargreaves and Thornthwaite PET, though its magnitude and the regional ranking depended on the method.\n\n\n\n\nTrend in drought-month frequency, 1965–2025 (Mann-Kendall Z). Top: precipitation-only SPI; bottom: SPEI, which also accounts for evaporative demand; left to right: 1-, 3- and 12-month timescales. Red shades show increases; black outlines mark significant trends. Source: Eşit et al. (2027), Fig. 3."
+  },
+  {
+    "objectID": "blog/2026-11-28-temperature-drought/index.html#why-the-reference-period-matters",
+    "href": "blog/2026-11-28-temperature-drought/index.html#why-the-reference-period-matters",
+    "title": "Drought is increasing even without less rain: the role of temperature",
+    "section": "Why the reference period matters",
+    "text": "Why the reference period matters\nDrought indices are computed against a reference period. Moving the reference period from 1965–1994 to 1996–2025 reduced SPEI-12 drought frequency in 2011–2025 from 40.6% to 23.1%. Using a recent reference period can partly hide the effect of warming, so drought monitoring systems need to choose their reference period deliberately."
+  },
+  {
+    "objectID": "blog/2026-11-28-temperature-drought/index.html#why-it-matters",
+    "href": "blog/2026-11-28-temperature-drought/index.html#why-it-matters",
+    "title": "Drought is increasing even without less rain: the role of temperature",
+    "section": "Why it matters",
+    "text": "Why it matters\nTürkiye is part of the rapidly warming Eastern Mediterranean. Our results show that the increase in drought frequency since the late 1990s is consistent with a dominant contribution from warming-driven evaporative demand rather than precipitation deficits. Drought monitoring based on precipitation alone can miss much of this increase."
+  },
+  {
+    "objectID": "blog/2026-11-28-temperature-drought/index.html#the-paper",
+    "href": "blog/2026-11-28-temperature-drought/index.html#the-paper",
+    "title": "Drought is increasing even without less rain: the role of temperature",
+    "section": "The paper",
+    "text": "The paper\nEşit M, Yaşa İ, Yüce Mİ, Değer İH (2027). Temperature-driven amplification of drought under shifting hydroclimatic regimes across Türkiye. Physics and Chemistry of the Earth, 145: 105032. doi:10.1016/j.pce.2026.105032"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "News from our group, short summaries of our work and notes on methods.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nDrought is increasing even without less rain: the role of temperature\n\n\n\n\n\n\npublication\n\n\ndrought\n\n\nclimate change\n\n\n\nOur new paper in Physics and Chemistry of the Earth shows that the rise in drought frequency in Türkiye since the late 1990s comes mainly from warming-driven evaporative demand.\n\n\n\n\n\n28 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nWe were at COP31: low flows in the Yeşilırmak Basin\n\n\n\n\n\n\nnews\n\n\nCOP31\n\n\nstreamflow\n\n\n\nAt COP31 Antalya, we presented findings from our BAP project on low-flow trends in the Yeşilırmak Basin at the YÖK pavilion.\n\n\n\n\n\n28 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nDrought risk maps for Southeastern Anatolia: our BAP project is funded\n\n\n\n\n\n\nnews\n\n\nproject\n\n\ncopula\n\n\n\nOur project led by Assoc. Prof. Dr. İbrahim Halil Deger will be funded by Hasan Kalyoncu University with a budget of 300,000 TL.\n\n\n\n\n\n15 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nFlash droughts are increasing in Türkiye: presented at COP31\n\n\n\n\n\n\nnews\n\n\nflash drought\n\n\nCOP31\n\n\n\nFirst results from our TÜBİTAK 1002-A project: growing-season flash drought frequency rose by 27.5% over the last 30 years. We presented the study at the YÖK pavilion at COP31.\n\n\n\n\n\n12 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nTürkiye’s vegetation calendar and its climate sensitivity\n\n\n\n\n\n\npublication\n\n\nphenology\n\n\nvegetation\n\n\n\nOur new paper in Ecosystems finds three distinct vegetation calendars in Türkiye and shows that highland ecosystems are the most sensitive to summer drought and heat.\n\n\n\n\n\n7 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nSnow loads in northeastern Türkiye: is the standard enough?\n\n\n\n\n\n\npublication\n\n\nsnow\n\n\nengineering\n\n\n\nOur new paper shows that snow loads estimated from 1950–2023 data at nine stations exceed the TS EN 1991-1-3 values at every station.\n\n\n\n\n\n6 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nOur work and the Sustainable Development Goals\n\n\n\n\n\n\nnews\n\n\nsustainability\n\n\n\nOur group’s work is linked to six of the United Nations Sustainable Development Goals.\n\n\n\n\n\n5 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to the Climate and Environment Group blog\n\n\n\n\n\n\nnews\n\n\n\nHere we will share news from our work, short summaries of our papers and notes on methods.\n\n\n\n\n\n10 October 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Funded by: Hasan Kalyoncu University Scientific Research Projects (BAP) · Period: 16 Nov 2026 – 16 Jan 2028 (14 months) · Budget: 300,000 TL Principal investigator: Assoc. Prof. Dr. İbrahim Halil Deger · Researchers: Prof. Dr. Mehmet İshak Yüce, Prof. Dr. Recep Demirci, Assoc. Prof. Dr. Musa Eşit, Res. Asst. İslam Yaşa\nProducing univariate and bivariate drought risk maps for Southeastern Anatolia by jointly modelling the duration and severity of meteorological droughts with two-dimensional copula functions, using data from the region’s weather stations (Adıyaman, Gaziantep, Kilis, Birecik, Şanlıurfa, Akçakale, Siverek, Diyarbakır, Batman, Siirt, Mardin and Cizre). Announcement\n\n\n\nFunded by: TÜBİTAK 1002-A Rapid Support Programme (Grant No. 126Y252) · Started: August 2026 Principal investigator: Assoc. Prof. Dr. Musa Eşit · Researchers: Prof. Dr. Mehmet İshak Yüce, Assoc. Prof. Dr. İbrahim Halil Deger, Res. Asst. İslam Yaşa\nDetecting flash droughts that develop within weeks across Türkiye using GLEAM soil moisture, validating them with the SPEI, and determining their spatial distribution, frequency and trends over 1980–2023; results are compared with ERA5-Land-based detections.\n\n\n\nFunded by: Adıyaman University Scientific Research Projects (BAP), MÜFMAP/2026-0001 Principal investigator: Assoc. Prof. Dr. Musa Eşit · Co-investigators: Res. Asst. İslam Yaşa, Prof. Dr. Mehmet İshak Yüce, Assoc. Prof. Dr. İbrahim Halil Deger\nTrend analysis of 1-, 3-, 7-, 30- and 90-day annual minimum and maximum flows at 15 DSİ/EİE gauging stations (daily discharge, 1954–2019) using Mann-Kendall, Spearman’s rho, ITA and Wilcoxon tests; drought–flood transitions and threshold sensitivity."
+  },
+  {
+    "objectID": "projects.html#ongoing-projects",
+    "href": "projects.html#ongoing-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "Funded by: Hasan Kalyoncu University Scientific Research Projects (BAP) · Period: 16 Nov 2026 – 16 Jan 2028 (14 months) · Budget: 300,000 TL Principal investigator: Assoc. Prof. Dr. İbrahim Halil Deger · Researchers: Prof. Dr. Mehmet İshak Yüce, Prof. Dr. Recep Demirci, Assoc. Prof. Dr. Musa Eşit, Res. Asst. İslam Yaşa\nProducing univariate and bivariate drought risk maps for Southeastern Anatolia by jointly modelling the duration and severity of meteorological droughts with two-dimensional copula functions, using data from the region’s weather stations (Adıyaman, Gaziantep, Kilis, Birecik, Şanlıurfa, Akçakale, Siverek, Diyarbakır, Batman, Siirt, Mardin and Cizre). Announcement\n\n\n\nFunded by: TÜBİTAK 1002-A Rapid Support Programme (Grant No. 126Y252) · Started: August 2026 Principal investigator: Assoc. Prof. Dr. Musa Eşit · Researchers: Prof. Dr. Mehmet İshak Yüce, Assoc. Prof. Dr. İbrahim Halil Deger, Res. Asst. İslam Yaşa\nDetecting flash droughts that develop within weeks across Türkiye using GLEAM soil moisture, validating them with the SPEI, and determining their spatial distribution, frequency and trends over 1980–2023; results are compared with ERA5-Land-based detections.\n\n\n\nFunded by: Adıyaman University Scientific Research Projects (BAP), MÜFMAP/2026-0001 Principal investigator: Assoc. Prof. Dr. Musa Eşit · Co-investigators: Res. Asst. İslam Yaşa, Prof. Dr. Mehmet İshak Yüce, Assoc. Prof. Dr. İbrahim Halil Deger\nTrend analysis of 1-, 3-, 7-, 30- and 90-day annual minimum and maximum flows at 15 DSİ/EİE gauging stations (daily discharge, 1954–2019) using Mann-Kendall, Spearman’s rho, ITA and Wilcoxon tests; drought–flood transitions and threshold sensitivity."
+  },
+  {
+    "objectID": "projects.html#completed-projects",
+    "href": "projects.html#completed-projects",
+    "title": "Projects",
+    "section": "Completed projects",
+    "text": "Completed projects\n\n\n\n\n\n\n\nProject\nPeriod\n\n\n\n\nDrought Risk Mapping of the Middle Euphrates, Kızılırmak and Yeşilırmak Basins Using Copula Functions\n2020–2025\n\n\nDevelopment of a Machine Learning-Based Model for Predicting Climate Parameters\n2024–2025\n\n\nDrought and Low-Flow Analysis in Hydrological Basins\n2015–2019"
+  },
+  {
+    "objectID": "blog/2026-11-06-snow-loads/index.html",
+    "href": "blog/2026-11-06-snow-loads/index.html",
+    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
+    "section": "",
+    "text": "In our new paper in Pure and Applied Geophysics, we examined whether the design snow loads used for roofs in northeastern Türkiye match the region’s actual snow conditions."
+  },
+  {
+    "objectID": "blog/2026-11-06-snow-loads/index.html#what-we-studied",
+    "href": "blog/2026-11-06-snow-loads/index.html#what-we-studied",
+    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
+    "section": "What we studied",
+    "text": "What we studied\nWe used annual maximum snow depth records from nine meteorological stations in northeastern Türkiye for 1950–2023, and asked two questions:\n\nHow has snow depth changed over the years?\nAre the snow loads in the TS EN 1991-1-3 design standard adequate for this region?"
+  },
+  {
+    "objectID": "blog/2026-11-06-snow-loads/index.html#trends-in-snow-depth",
+    "href": "blog/2026-11-06-snow-loads/index.html#trends-in-snow-depth",
+    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
+    "section": "Trends in snow depth",
+    "text": "Trends in snow depth\nWe analyzed trends with classical nonparametric tests and with Innovative Trend Analysis (ITA). A clear split emerged across the region:\n\nHigh-elevation continental stations show stable and persistent snow conditions.\nCoastal and basin stations are dominated by episodic extreme events and large year-to-year variability.\n\nAt Ardahan and Ağrı, decreasing snow depth was statistically significant in all three classical tests. When ITA split the values into severity classes, it revealed changes at other stations that occur only in certain classes and that monotonic trend tests cannot detect.\n\n\n\nSpatial distribution of annual maximum snow depth trends at the nine stations, from five methods (Mann-Kendall, modified Mann-Kendall, Spearman’s rho, ITA and Wilcoxon). Circle size is proportional to the trend statistic; negative values indicate a decrease. Source: Ünsal et al. (2026), Fig. 7."
+  },
+  {
+    "objectID": "blog/2026-11-06-snow-loads/index.html#are-design-snow-loads-adequate",
+    "href": "blog/2026-11-06-snow-loads/index.html#are-design-snow-loads-adequate",
+    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
+    "section": "Are design snow loads adequate?",
+    "text": "Are design snow loads adequate?\nUsing the best-fitting probability distribution for each station, we estimated probable maximum snow depths for return periods of up to 200 years. We then compared equivalent snow loads for the 50-year return period, which matches the standard’s exceedance probability of 0.02, with the standard’s reference values.\nThe result: the standard systematically underestimates snow loads across the region. Assuming a settled snow density of 3 kN/m³, the calculated load exceeded the prescribed threshold at all nine stations. Station-specific correction factors reached 4.88."
+  },
+  {
+    "objectID": "blog/2026-11-06-snow-loads/index.html#why-it-matters",
+    "href": "blog/2026-11-06-snow-loads/index.html#why-it-matters",
+    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
+    "section": "Why it matters",
+    "text": "Why it matters\nTo the best of our knowledge, this is the first study to directly link station-level probabilistic snow load estimates with a formal adequacy assessment of TS EN 1991-1-3 for this region. The results provide a quantitative basis for a regionally calibrated revision of design snow load standards, and are directly relevant to structural engineers, municipalities and standards bodies."
+  },
+  {
+    "objectID": "blog/2026-11-06-snow-loads/index.html#the-paper",
+    "href": "blog/2026-11-06-snow-loads/index.html#the-paper",
+    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
+    "section": "The paper",
+    "text": "The paper\nÜnsal İ, Kılıç Z, Şahan MF, Eşit M, Yalçın S (2026). Spatiotemporal variability of annual maximum snow depth and reassessment of design snow loads in northeastern Türkiye (1950–2023). Pure and Applied Geophysics. doi:10.1007/s00024-026-04156-z\nFor snow load or extreme precipitation analyses for your region or project, see our Consulting page."
+  },
+  {
+    "objectID": "blog/2026-11-15-bap-southeast/index.html",
+    "href": "blog/2026-11-15-bap-southeast/index.html",
+    "title": "Drought risk maps for Southeastern Anatolia: our BAP project is funded",
+    "section": "",
+    "text": "Our project led by Assoc. Prof. Dr. İbrahim Halil Deger has been accepted for funding by the Hasan Kalyoncu University Scientific Research Projects (BAP) Coordination Office.\nProject: Univariate and Bivariate Meteorological Drought Risk Maps of the Southeastern Anatolia Region Using Two-Dimensional Copula Functions"
+  },
+  {
+    "objectID": "blog/2026-11-15-bap-southeast/index.html#what-we-will-do",
+    "href": "blog/2026-11-15-bap-southeast/index.html#what-we-will-do",
+    "title": "Drought risk maps for Southeastern Anatolia: our BAP project is funded",
+    "section": "What we will do",
+    "text": "What we will do\nHow long a drought lasts and how severe it is are linked. Studying them separately can misrepresent how often long, severe droughts occur. In this project we will model the two together with two-dimensional copula functions and produce univariate and bivariate meteorological drought risk maps for the Southeastern Anatolia Region.\nWe will use data from the Adıyaman, Gaziantep, Kilis, Birecik, Şanlıurfa, Akçakale, Siverek, Diyarbakır, Batman, Siirt, Mardin and Cizre weather stations.\n\n\n\nAnnouncement of our BAP project: the project team, the study area and stations in Southeastern Anatolia, and the Sustainable Development Goals it contributes to"
+  },
+  {
+    "objectID": "blog/2026-11-15-bap-southeast/index.html#contribution-to-the-sustainable-development-goals",
+    "href": "blog/2026-11-15-bap-southeast/index.html#contribution-to-the-sustainable-development-goals",
+    "title": "Drought risk maps for Southeastern Anatolia: our BAP project is funded",
+    "section": "Contribution to the Sustainable Development Goals",
+    "text": "Contribution to the Sustainable Development Goals\nThe project aims to contribute to Zero Hunger (SDG 2), Clean Water and Sanitation (SDG 6), Sustainable Cities (SDG 11), Climate Action (SDG 13), Life on Land (SDG 15) and Partnerships for the Goals (SDG 17).\nFor more on the project, see our Projects page."
+  },
+  {
+    "objectID": "blog/2026-11-05-sustainable-development/index.html",
+    "href": "blog/2026-11-05-sustainable-development/index.html",
+    "title": "Our work and the Sustainable Development Goals",
+    "section": "",
+    "text": "According to Scopus, our group’s work on drought, water resources and climate change is linked to the following United Nations Sustainable Development Goals (SDGs):\n\nGoal 6: Clean Water and Sanitation\nGoal 8: Decent Work and Economic Growth\nGoal 11: Sustainable Cities and Communities\nGoal 13: Climate Action\nGoal 14: Life Below Water\nGoal 17: Partnerships for the Goals\n\n\n\n\nOur team and the Sustainable Development Goals our work is linked to\n\n\nOur studies measure drought risk, changes in streamflow and the impacts of climate change. We aim for them to support decision makers in areas ranging from water resources management to climate adaptation in cities."
   },
   {
     "objectID": "blog/2026-11-07-phenology/index.html",
@@ -133,290 +357,87 @@
     "text": "The paper\nEşit M, Yılmaz Y, Kalkan N (2026). Phenological regimes of Türkiye and the spatial structure of their climate sensitivity. Ecosystems, 29: 97. doi:10.1007/s10021-026-01122-7"
   },
   {
-    "objectID": "blog/2026-11-05-sustainable-development/index.html",
-    "href": "blog/2026-11-05-sustainable-development/index.html",
-    "title": "Our work and the Sustainable Development Goals",
+    "objectID": "consulting.html",
+    "href": "consulting.html",
+    "title": "Consulting",
     "section": "",
-    "text": "According to Scopus, our group’s work on drought, water resources and climate change is linked to the following United Nations Sustainable Development Goals (SDGs):\n\nGoal 6: Clean Water and Sanitation\nGoal 8: Decent Work and Economic Growth\nGoal 11: Sustainable Cities and Communities\nGoal 13: Climate Action\nGoal 14: Life Below Water\nGoal 17: Partnerships for the Goals\n\n\n\n\nOur team and the Sustainable Development Goals our work is linked to\n\n\nOur studies measure drought risk, changes in streamflow and the impacts of climate change. We aim for them to support decision makers in areas ranging from water resources management to climate adaptation in cities."
+    "text": "Our team brings the experience of 68 published studies on drought, hydrology and climate change, and of projects funded by TÜBİTAK and universities, to organizations. We produce analyses and reports based on measured data, using the same methods we use in peer-reviewed work."
   },
   {
-    "objectID": "blog/2026-11-15-bap-southeast/index.html",
-    "href": "blog/2026-11-15-bap-southeast/index.html",
-    "title": "Drought risk maps for Southeastern Anatolia: our BAP project is funded",
+    "objectID": "consulting.html#what-we-can-work-on",
+    "href": "consulting.html#what-we-can-work-on",
+    "title": "Consulting",
+    "section": "What we can work on",
+    "text": "What we can work on\n\n\nDrought risk\nMeteorological and hydrological drought analysis for a province, basin or facility; drought severity, duration and return periods; drought risk maps.\n\n\nWater resources and streamflow\nLow- and high-flow analysis, low-flow frequency analysis, and hydrological inputs for water supply and environmental flow assessments.\n\n\nFloods and extreme rainfall\nIntensity-duration-frequency curves, trend analysis of extreme rainfall, and assessment of transitions between drought and flood.\n\n\nClimate change impact\nFuture precipitation, temperature and drought conditions for a region or investment using CMIP6 scenarios; long-term trend analysis.\n\n\nAgriculture and soil moisture\nAgricultural drought monitoring with soil moisture and vegetation data, flash drought risk, and analyses for irrigation planning.\n\n\nData and forecasting models\nCompiling and validating station, satellite and reanalysis data (MGM, ERA5-Land, GLEAM, CHIRPS); machine learning-based forecasting models."
+  },
+  {
+    "objectID": "consulting.html#who-we-work-with",
+    "href": "consulting.html#who-we-work-with",
+    "title": "Consulting",
+    "section": "Who we work with",
+    "text": "Who we work with\n\n\n\n\n\n\n\nSector\nExample need\n\n\n\n\nMunicipalities and water utilities\nDrought risk for drinking water sources; rainfall curves for stormwater infrastructure\n\n\nAgriculture and food companies\nDrought frequency in production regions and the possible effect of climate change on yields\n\n\nEnergy (hydro, solar, wind)\nStreamflow and rainfall trends, long-term water potential\n\n\nInsurance and finance\nReturn periods of droughts and extreme rainfall, climate risk reporting\n\n\nConstruction and engineering firms\nHydrological and climate baseline reports for project sites\n\n\nDevelopment agencies and public bodies\nScientific support for regional drought action plans"
+  },
+  {
+    "objectID": "consulting.html#what-we-deliver",
+    "href": "consulting.html#what-we-deliver",
+    "title": "Consulting",
+    "section": "What we deliver",
+    "text": "What we deliver\n\nTechnical report: data, methods, findings and recommendations, ready for your decision process.\nMaps and charts: drought risk maps, trend charts, return-period curves.\nData sets: cleaned and documented data used and produced in the analysis.\nPresentations and training: presenting findings to your team; hands-on training on drought indices and trend analysis.\nJoint projects: preparing and running joint proposals for TÜBİTAK, development agency and EU calls."
+  },
+  {
+    "objectID": "consulting.html#how-we-work",
+    "href": "consulting.html#how-we-work",
+    "title": "Consulting",
+    "section": "How we work",
+    "text": "How we work\n\nInitial meeting: we discuss your needs and the data you have.\nScope and proposal: we propose the method, deliverables and timeline in writing.\nAnalysis: we compile the data, run the analyses and share interim results with you.\nReport and presentation: we deliver the results as a report and present them to your team."
+  },
+  {
+    "objectID": "consulting.html#contact",
+    "href": "consulting.html#contact",
+    "title": "Consulting",
+    "section": "Contact",
+    "text": "Contact\nFor consulting enquiries: Assoc. Prof. Dr. Musa Eşit, mesit@adiyaman.edu.tr"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
     "section": "",
-    "text": "Our project led by Assoc. Prof. Dr. İbrahim Halil Deger has been accepted for funding by the Hasan Kalyoncu University Scientific Research Projects (BAP) Coordination Office.\nProject: Univariate and Bivariate Meteorological Drought Risk Maps of the Southeastern Anatolia Region Using Two-Dimensional Copula Functions"
+    "text": "Published work by group members (last updated: November 2026). For an up-to-date list, see the group leader’s Google Scholar profile."
   },
   {
-    "objectID": "blog/2026-11-15-bap-southeast/index.html#what-we-will-do",
-    "href": "blog/2026-11-15-bap-southeast/index.html#what-we-will-do",
-    "title": "Drought risk maps for Southeastern Anatolia: our BAP project is funded",
-    "section": "What we will do",
-    "text": "What we will do\nHow long a drought lasts and how severe it is are linked. Studying them separately can misrepresent how often long, severe droughts occur. In this project we will model the two together with two-dimensional copula functions and produce univariate and bivariate meteorological drought risk maps for the Southeastern Anatolia Region.\nWe will use data from the Adıyaman, Gaziantep, Kilis, Birecik, Şanlıurfa, Akçakale, Siverek, Diyarbakır, Batman, Siirt, Mardin and Cizre weather stations.\n\n\n\nAnnouncement of our BAP project: the project team, the study area and stations in Southeastern Anatolia, and the Sustainable Development Goals it contributes to"
+    "objectID": "publications.html#international-peer-reviewed-journal-articles",
+    "href": "publications.html#international-peer-reviewed-journal-articles",
+    "title": "Publications",
+    "section": "International peer-reviewed journal articles",
+    "text": "International peer-reviewed journal articles\n\nEşit M, Yaşa İ, Yüce Mİ, Değer İH (2027). Temperature-driven amplification of drought under shifting hydroclimatic regimes across Türkiye. Physics and Chemistry of the Earth, 145: 105032. doi:10.1016/j.pce.2026.105032\nEşit M, Yılmaz Y, Kalkan N (2026). Phenological regimes of Türkiye and the spatial structure of their climate sensitivity. Ecosystems, 29: 97. doi:10.1007/s10021-026-01122-7\nÜnsal İ, Kılıç Z, Şahan MF, Eşit M, Yalçın S (2026). Spatiotemporal variability of annual maximum snow depth and reassessment of design snow loads in northeastern Türkiye (1950–2023). Pure and Applied Geophysics. doi:10.1007/s00024-026-04156-z\nEşit M, Değer İH, Yüce Mİ, Yaşa İ, Akbaş E (2026). Introducing Rolling Window Innovative Trend Analysis (RW-ITA): a new method for identifying hidden trends in hydro-meteorological variables. Water Resources Management, 40: 462. doi:10.1007/s11269-026-04831-9\nHaas H, Eşit M, Kalin L, Lehrter J (2026). Ecohydrological trend detection in the Mobile Bay Watershed-AL using a rolling window Mann-Kendall test. Journal of Hydrology\nEşit M, Yüce Mİ, Yaşa İ, Değer İH (2025). Enhanced drought vulnerability in the Kızılırmak Basin: understanding the influence of climate models. Pure and Applied Geophysics, 182: 3813–3830. doi:10.1007/s00024-025-03788-x\nEşit M, Yüce Mİ, Yaşa İ, Değer İH (2025). Seasonal and annual precipitation characteristics of Türkiye and the influence of atmospheric-ocean interactions. Stochastic Environmental Research and Risk Assessment, 39(9): 4107–4124. doi:10.1007/s00477-025-03052-7\nDeğer İH, Yüce Mİ, Eşit M (2025). Determination of univariate, bivariate and conditional return periods of hydrological droughts using two-dimensional multivariate functions. Stochastic Environmental Research and Risk Assessment, 39: 5169–5193. doi:10.1007/s00477-025-03076-z\nDeğer İH, Yüce Mİ, Eşit M (2025). Spatio-temporal variability of hydrological drought and trends: implementation of classical and innovative approaches. Water Resources Management, 39: 5879–5910. doi:10.1007/s11269-025-04229-z\nDuan Y, Kumar S, Maruf M, Kavoo TM, Rangwala I, Richter JH, Glanville AA, King T, Eşit M, Raczka B, Raeder K (2025). Enhancing sub-seasonal soil moisture forecasts through land initialization. npj Climate and Atmospheric Science, 8: 100. doi:10.1038/s41612-025-00987-0\nYüce Mİ, Aytek A, Eşit M, Değer İH, Yaşa İ, Şimşek A, Uğur F (2025). Investigation of the meteorological and hydrological drought characteristics in Yeşilırmak Basin, Türkiye. Theoretical and Applied Climatology. doi:10.1007/s00704-025-05437-8\nAkbaş E, Çelik R, Eşit M, Değer İH (2025). Climate change impacts on hydrological and meteorological variables in Diyarbakır Province: trend analysis and machine learning-based drought forecasting. Theoretical and Applied Climatology. doi:10.1007/s00704-025-05533-9\nAcar R, Akbaş E, Köyceğiz C, Eşit M (2025). Rainfall trends in the transboundary Euphrates-Tigris River Basin. Environmental Earth Sciences. doi:10.1007/s12665-025-12480-1\nÇoban Ö, Eşit M, Yalçın S, Bozkurt F (2025). Better with fewer features: climate dynamics estimation for Van Lake basin using feature selection. Environmental Science and Pollution Research. doi:10.1007/s11356-025-36057-4\nEşit M, Yüce Mİ, Değer İH, Yaşa İ (2024). Trend and variability analysis in rainfall and temperature records over Van Province, Türkiye. Theoretical and Applied Climatology. doi:10.1007/s00704-023-04644-5\nÇoban Ö, Eşit M, Yalçın S (2024). ML-DPIE: comparative evaluation of machine learning methods for drought parameter index estimation: a case study of Türkiye. Natural Hazards. doi:10.1007/s11069-023-06233-1\nRobleh HB, Yüce Mİ, Eşit M, Değer İH (2024). Meteorological drought monitoring in Kızılırmak Basin, Türkiye. Environmental Earth Sciences, 83: 265. doi:10.1007/s12665-024-11550-0\nYüce Mİ, Değer İH, Eşit M (2023). Hydrological drought analysis of Yeşilırmak Basin of Turkey by streamflow drought index (SDI) and innovative trend analysis (ITA). Theoretical and Applied Climatology, 153: 1439–1462. doi:10.1007/s00704-023-04545-7\nDeğer İH, Eşit M, Yüce Mİ (2023). Univariate and bivariate hydrological drought frequency analysis by copula functions. Water Resources Management, 37: 4881–4907. doi:10.1007/s11269-023-03586-x\nEşit M, Yüce Mİ (2023). Copula-based bivariate drought severity and duration frequency analysis considering spatial–temporal variability in the Ceyhan Basin, Turkey. Theoretical and Applied Climatology, 151: 1113–1131. doi:10.1007/s00704-022-04317-9\nYalçın S, Eşit M, Çoban Ö (2023). A new deep learning method for meteorological drought estimation based-on standard precipitation evapotranspiration index. Engineering Applications of Artificial Intelligence. doi:10.1016/j.engappai.2023.106550\nEşit M, Çelik R, Akbaş E (2023). Spatial and temporal variation of meteorological parameters in the lower Tigris–Euphrates basin, Türkiye: application of non-parametric methods and an innovative trend approach. Water Science & Technology. doi:10.2166/wst.2023.116\nEşit M, Çelik R, Akbaş E (2023). Long-term meteorological and hydrological drought characteristics on the lower Tigris-Euphrates basin, Türkiye: relation, impact and trend. Environmental Earth Sciences. doi:10.1007/s12665-023-11182-w\nEşit M (2022). Investigation of innovative trend approaches (ITA with significance test and IPTA) comparing to the classical trend method of monthly and annual hydrometeorological variables: a case study of Ankara region, Turkey. Journal of Water and Climate Change. doi:10.2166/wcc.2022.356\nYüce Mİ, Eşit M, Kalaycıoğlu V (2022). Investigation of trends in extreme events: a case study of Ceyhan Basin, Turkey. Journal of Applied Water Engineering and Research. doi:10.1080/23249676.2022.2113462\nEşit M, Yüce Mİ (2022). Comprehensive evaluation of trend analysis of extreme drought events in the Ceyhan River Basin, Turkey. Meteorology Hydrology and Water Management (IMGW-PIB)\nYalçın S, Eşit M, Yüce Mİ (2022). Climatological parameters estimation based on artificial intelligence techniques with particle swarm optimization and deep neural networks. Journal of Universal Computer Science. https://lib.jucs.org/article/82370/\nEşit M, Kumar S, Pandey A, Lawrence DM, Rangwala I, Yeager S (2021). Seasonal to multi-year soil moisture drought forecasting. npj Climate and Atmospheric Science, 4: 16. doi:10.1038/s41612-021-00172-z\nYüce Mİ, Eşit M (2021). Drought monitoring in Ceyhan Basin, Turkey. Journal of Applied Water Engineering and Research. doi:10.1080/23249676.2021.1932616\nEriş E, Aksoy H, Önöz B, Çetin M, Yüce Mİ, Selek B, Aksu H, Burgan Hİ, Eşit M, Yıldırım I, Ünsal Karakuş E (2019). Frequency analysis of low flows in intermittent and non-intermittent rivers from hydrological basins in Turkey. Water Supply, 19(1): 30–39. doi:10.2166/ws.2018.051\nYüce Mİ, Eşit M, Karataş MÇ (2019). Hydraulic geometry analysis of Ceyhan River, Turkey. SN Applied Sciences. doi:10.1007/s42452-019-0800-1\nYüce Mİ, Eşit M, Muratoğlu A (2015). Determining hydraulic geometry parameters of Seyhan River. American Journal of Engineering, Technology and Society"
   },
   {
-    "objectID": "blog/2026-11-15-bap-southeast/index.html#contribution-to-the-sustainable-development-goals",
-    "href": "blog/2026-11-15-bap-southeast/index.html#contribution-to-the-sustainable-development-goals",
-    "title": "Drought risk maps for Southeastern Anatolia: our BAP project is funded",
-    "section": "Contribution to the Sustainable Development Goals",
-    "text": "Contribution to the Sustainable Development Goals\nThe project aims to contribute to Zero Hunger (SDG 2), Clean Water and Sanitation (SDG 6), Sustainable Cities (SDG 11), Climate Action (SDG 13), Life on Land (SDG 15) and Partnerships for the Goals (SDG 17).\nFor more on the project, see our Projects page."
+    "objectID": "publications.html#national-peer-reviewed-journal-articles",
+    "href": "publications.html#national-peer-reviewed-journal-articles",
+    "title": "Publications",
+    "section": "National peer-reviewed journal articles",
+    "text": "National peer-reviewed journal articles\n\nYaşa İ, Yüce Mİ, Eşit M (2023). Homogeneity and change point detection analysis of seasonal and annual precipitation and temperature series Van, Türkiye. Yüzüncü Yıl Üniversitesi Fen Bilimleri Enstitüsü Dergisi, 28(3): 1012–1028. doi:10.53433/yyufbed.1204538\nAkbaş E, Çelik R, Eşit M (2023). Mann Kendall, Spearman Rho ve Yenilikçi Şen yöntemlerinin meteorolojik veriler kullanılarak karşılaştırılması: Batman bölgesi örneği. Yüzüncü Yıl Üniversitesi Fen Bilimleri Enstitüsü Dergisi, 28(1): 239–251. doi:10.53433/yyufbed.1165696\nDeğer İH, Yüce Mİ, Eşit M (2023). An investigation of hydrological drought characteristics in Kızılırmak Basin, Türkiye: impacts and trends. Bitlis Eren Üniversitesi Fen Bilimleri Dergisi, 12: 126–139. doi:10.17798/bitlisfen.1200742\nEşit M (2022). Determination of the most appropriate probability distribution models for the meteorological variables. Bitlis Eren Üniversitesi Fen Bilimleri Dergisi. doi:10.17798/bitlisfen.1168077\nYüce Mİ, Aksoy H, Aytek A, Eşit M, Uğur F, Yaşa İ, Şimşek A, Değer İH (2022). SPI ve SPEI ile Samsun ili kuraklık analizi. Kahramanmaraş Sütçü İmam Üniversitesi Mühendislik Bilimleri Dergisi. http://jes.ksu.edu.tr/en/pub/issue/72473/1108663\nEşit M, Yüce Mİ (2022). Çok değişkenli kuraklık frekans analizi ve risk değerlendirmesi: Kahramanmaraş örneği. Doğal Afetler ve Çevre Dergisi, 8: 368–382. doi:10.21324/dacd.1066958\nEşit M, Yüce Mİ (2021). Kopula yöntemi ile Osmaniye bölgesinin iki değişkenli kuraklık frekans analizi. Academic Platform Journal of Engineering and Science. doi:10.21541/apjes.728959\nYüce Mİ, Eşit M (2020). Ceyhan Havzasının kuraklık risk haritasının SPI ve SPEI metotları ile belirlenmesi. Su Kaynakları. https://dergipark.org.tr/en/download/article-file/1077339\nAksoy H, Eriş E, Önöz B, Çetin M, Yüce Mİ, Selek B, Aksu H, Burgan Hİ, Eşit M, Yıldırım I, Ünsal Karakuş E (2018). Düşük akımların frekans analizi ve çevresel akış ile ilişkisi. Dicle Üniversitesi Mühendislik Fakültesi Mühendislik Dergisi, 9(1): 503–514. https://dergipark.org.tr/tr/pub/dumf/issue/36316/413054\nYüce Ş, Ercan B, Eşit M, Ünsal M, Yüce Mİ (2018). Seyhan Havzası yağış verilerinin eğilim analizi. İklim Değişikliği ve Çevre. http://dergipark.gov.tr/idec/issue/39582/450998"
   },
   {
-    "objectID": "blog/2026-11-06-snow-loads/index.html",
-    "href": "blog/2026-11-06-snow-loads/index.html",
-    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
+    "objectID": "publications.html#book-chapter",
+    "href": "publications.html#book-chapter",
+    "title": "Publications",
+    "section": "Book chapter",
+    "text": "Book chapter\n\nRobleh HB, Yüce Mİ, Eşit M, Değer İH (2024). Meteorological drought analysis in Kızılırmak Basin, Türkiye. In: International Conference on Water Problems in Mediterranean Countries, Environmental Earth Sciences serisi, Springer, ss. 97–108. doi:10.1007/978-3-031-65960-7_8"
+  },
+  {
+    "objectID": "publications.html#conference-papers",
+    "href": "publications.html#conference-papers",
+    "title": "Publications",
+    "section": "Conference papers",
+    "text": "Conference papers\n\nEşit M, Yüce Mİ, Değer İH, Yaşa İ (2026). Kayan pencereli Mann-Kendall ve yenilikçi eğilim analizi yöntemlerinin ortak anlamlılık çatısı altında karşılaştırılması: Van, Ağrı ve Iğdır örneği. 13th National Hydrology Congress, Gebze Technical University, 14–17 October 2026 (Paper No. 132, accepted with minor revision)\nDeğer İH, Yüce Mİ, Eşit M (2025). Developing relationships for hydrological drought characteristics by copula functions. 4th Global Summit on Advances in Earth Science and Climate Change\nDeğer İH, Yüce Mİ, Eşit M (2023). Hydrological drought analysis of Euphrates Basin, Türkiye using specific streamflow stations. 4th International Cappadocia Scientific Research Congress\nYüce Mİ, Aksoy H, Aytek A, Eşit M, Yaşa İ, Şimşek A, Değer İH, Uğur F (2022). Kuraklık parametreleri için SPI ve SPEI indislerini kullanarak uygun dağılımların hesaplanması. 11. Ulusal Hidroloji Kongresi\nYüce Mİ, Aksoy H, Aytek A, Eşit M, Şimşek A, Uğur F, Yaşa İ, Değer İH (2022). Meteorolojik kuraklık değerlendirmesi için SPI, SPEI ve RDI indislerinin karşılaştırılması. 11. Ulusal Hidroloji Kongresi\nDeğer İH, Yüce Mİ, Aytek A, Eşit M (2022). Akım kuraklık indeksine (AKİ) dayalı hidrolojik kuraklık analizi: Yeşilırmak Havzası örneği. 11. Ulusal Hidroloji Kongresi\nDeğer İH, Yüce Mİ, Aytek A, Eşit M, Uğur F (2022). Gaziantep ili için yağış şiddet-süre-tekerrür eğrilerinin tespiti. 11. Ulusal Hidroloji Kongresi\nDeğer İH, Yüce Mİ, Eşit M (2022). Hydrological drought analysis by streamflow drought index and innovative trend analysis: a case study of Kızılırmak Basin of Turkey. 4th International Conference on Applied Engineering and Natural Sciences (abstract)\nYüce Mİ, Eşit M, Yaşa İ (2022). Homogeneity analysis and change point detection of seasonal and annual precipitation and temperature series: a case study of Van. International Eurasian Climate Change Congress (abstract)\nEşit M (2022). Adıyaman ilinin meteoroloji verilerinin Mann-Kendall ve yenilikçi Şen yöntemi ile analizi. International Korkut Ata Scientific Researches Conference\nYüce Mİ, Aksoy H, Önöz B, Çetin M, Eriş E, Eşit M, Burgan Hİ, Kalaycıoğlu V (2019). İklim değişikliğinin yağışlar üzerine etkisi: Kahramanmaraş ve Osmaniye örneği. 10. Ulusal Hidroloji Kongresi\nAksoy H, Çetin M, Önöz B, Yüce Mİ, Eriş E, Selek B, Aksu H, Burgan Hİ, Çavuş Y, Eşit M, Orta S (2019). Frekans analizi ile kritik kuraklık şiddet-süre-frekans eğrilerinin elde edilmesi. 10. Ulusal Hidroloji Kongresi\nAksoy H, Önöz B, Çetin M, Yüce Mİ, Eriş E, Selek B, Aksu H, Burgan Hİ, Eşit M, Orta S, Çavuş Y (2018). Edirne için kuraklık şiddet-süre-frekans eğrileri. Ulusal Hidrojeoloji ve Su Kaynakları Sempozyumu (HİDRO 2018)\nAksoy H, Eriş E, Çetin M, Önöz B, Yüce Mİ, Selek B, Aksu H, Burgan Hİ, Eşit M (2018). Gediz Havzasında kuraklık analizi. Uluslararası Katılımlı TUJJB Bilimsel Kongresi\nÇetin M, Aksoy H, Önöz B, Eriş E, Yüce Mİ, Selek B, Aksu H, Burgan Hİ, Eşit M, Çavuş Y, Orta S (2018). Deriving accumulated precipitation deficits from drought severity-duration-frequency curves: a case study in Adana Province, Turkey. 1st International Congress on Agricultural Structures and Irrigation\nAksoy H, Önöz B, Çetin M, Yüce Mİ, Eriş E, Selek B, Aksu H, Burgan Hİ, Eşit M, Orta S, Çavuş Y (2018). SPI-based drought severity-duration-frequency analysis. 13th International Congress on Advances in Civil Engineering (ACE 2018)\nYüce Mİ, Eşit M, Ercan B (2018). A relationship between flow discharge, sediment discharge and sub-basin areas in Ceyhan catchment. 13th International Congress on Advances in Civil Engineering\nYüce Ş, Ercan B, Eşit M, Yüce Mİ, Ünsal M (2018). Seyhan Havzası yağış verilerinin eğilim analizi. Uluslararası Su ve Çevre Kongresi\nAksoy H, Eriş E, Önöz B, Çetin M, Yüce Mİ, Selek B, Burgan Hİ, Ucan M, Eşit M, Kayan G, Çaylak E, Aksu H (2017). Frequency analysis of low flows. IWA 2nd Regional Symposium on Water, Wastewater and Environment\nAksoy H, Eriş E, Önöz B, Çetin M, Yüce Mİ, Selek B, Aksu H, Burgan Hİ, Yıldırım I, Eşit M, Ünsal Karakuş E (2017). Kuruyan akarsularda düşük akımların frekans analizi. IX. Ulusal Hidroloji Kongresi\nMuratoğlu A, Yüce Mİ, Eşit M (2016). Foil generation inspiring from nature. International Conference on Natural Science and Engineering\nYüce Mİ, Muratoğlu A, Yüce Ş, Eşit M (2016). Gaziantep ilinin gelecekteki ihtiyacını karşılamak üzere Göksu Havzasından su temini. International Symposium of Water and Wastewater Management\nYüce Mİ, Eşit M, Muratoğlu A (2016). A relationship between basin area and average discharge: a case study for Turkey. International Science and Technology Conference\nEşit M, Yüce Mİ, Muratoğlu A (2015). Assessment hydraulic geometry of Seyhan River for downstream modelling. 3rd International Symposium on Innovative Technologies in Engineering and Science\nPala M, Tekin ÖF, Eşit M (2015). Yumuşak kat düzensizliğine sahip bitişik nizam binaların deprem kaynaklı çarpışma analizi. 3rd International Symposium on Innovative Technologies in Engineering and Science"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
     "section": "",
-    "text": "In our new paper in Pure and Applied Geophysics, we examined whether the design snow loads used for roofs in northeastern Türkiye match the region’s actual snow conditions."
-  },
-  {
-    "objectID": "blog/2026-11-06-snow-loads/index.html#what-we-studied",
-    "href": "blog/2026-11-06-snow-loads/index.html#what-we-studied",
-    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
-    "section": "What we studied",
-    "text": "What we studied\nWe used annual maximum snow depth records from nine meteorological stations in northeastern Türkiye for 1950–2023, and asked two questions:\n\nHow has snow depth changed over the years?\nAre the snow loads in the TS EN 1991-1-3 design standard adequate for this region?"
-  },
-  {
-    "objectID": "blog/2026-11-06-snow-loads/index.html#trends-in-snow-depth",
-    "href": "blog/2026-11-06-snow-loads/index.html#trends-in-snow-depth",
-    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
-    "section": "Trends in snow depth",
-    "text": "Trends in snow depth\nWe analyzed trends with classical nonparametric tests and with Innovative Trend Analysis (ITA). A clear split emerged across the region:\n\nHigh-elevation continental stations show stable and persistent snow conditions.\nCoastal and basin stations are dominated by episodic extreme events and large year-to-year variability.\n\nAt Ardahan and Ağrı, decreasing snow depth was statistically significant in all three classical tests. When ITA split the values into severity classes, it revealed changes at other stations that occur only in certain classes and that monotonic trend tests cannot detect.\n\n\n\nSpatial distribution of annual maximum snow depth trends at the nine stations, from five methods (Mann-Kendall, modified Mann-Kendall, Spearman’s rho, ITA and Wilcoxon). Circle size is proportional to the trend statistic; negative values indicate a decrease. Source: Ünsal et al. (2026), Fig. 7."
-  },
-  {
-    "objectID": "blog/2026-11-06-snow-loads/index.html#are-design-snow-loads-adequate",
-    "href": "blog/2026-11-06-snow-loads/index.html#are-design-snow-loads-adequate",
-    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
-    "section": "Are design snow loads adequate?",
-    "text": "Are design snow loads adequate?\nUsing the best-fitting probability distribution for each station, we estimated probable maximum snow depths for return periods of up to 200 years. We then compared equivalent snow loads for the 50-year return period, which matches the standard’s exceedance probability of 0.02, with the standard’s reference values.\nThe result: the standard systematically underestimates snow loads across the region. Assuming a settled snow density of 3 kN/m³, the calculated load exceeded the prescribed threshold at all nine stations. Station-specific correction factors reached 4.88."
-  },
-  {
-    "objectID": "blog/2026-11-06-snow-loads/index.html#why-it-matters",
-    "href": "blog/2026-11-06-snow-loads/index.html#why-it-matters",
-    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
-    "section": "Why it matters",
-    "text": "Why it matters\nTo the best of our knowledge, this is the first study to directly link station-level probabilistic snow load estimates with a formal adequacy assessment of TS EN 1991-1-3 for this region. The results provide a quantitative basis for a regionally calibrated revision of design snow load standards, and are directly relevant to structural engineers, municipalities and standards bodies."
-  },
-  {
-    "objectID": "blog/2026-11-06-snow-loads/index.html#the-paper",
-    "href": "blog/2026-11-06-snow-loads/index.html#the-paper",
-    "title": "Snow loads in northeastern Türkiye: is the standard enough?",
-    "section": "The paper",
-    "text": "The paper\nÜnsal İ, Kılıç Z, Şahan MF, Eşit M, Yalçın S (2026). Spatiotemporal variability of annual maximum snow depth and reassessment of design snow loads in northeastern Türkiye (1950–2023). Pure and Applied Geophysics. doi:10.1007/s00024-026-04156-z\nFor snow load or extreme precipitation analyses for your region or project, see our Consulting page."
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Funded by: Hasan Kalyoncu University Scientific Research Projects (BAP) · Period: 16 Nov 2026 – 16 Jan 2028 (14 months) · Budget: 300,000 TL Principal investigator: Assoc. Prof. Dr. İbrahim Halil Deger · Researchers: Prof. Dr. Mehmet İshak Yüce, Prof. Dr. Recep Demirci, Assoc. Prof. Dr. Musa Eşit, Res. Asst. İslam Yaşa\nProducing univariate and bivariate drought risk maps for Southeastern Anatolia by jointly modelling the duration and severity of meteorological droughts with two-dimensional copula functions, using data from the region’s weather stations (Adıyaman, Gaziantep, Kilis, Birecik, Şanlıurfa, Akçakale, Siverek, Diyarbakır, Batman, Siirt, Mardin and Cizre). Announcement\n\n\n\nFunded by: TÜBİTAK 1002-A Rapid Support Programme (Grant No. 126Y252) · Started: August 2026 Principal investigator: Assoc. Prof. Dr. Musa Eşit · Researchers: Prof. Dr. Mehmet İshak Yüce, Assoc. Prof. Dr. İbrahim Halil Deger, Res. Asst. İslam Yaşa\nDetecting flash droughts that develop within weeks across Türkiye using GLEAM soil moisture, validating them with the SPEI, and determining their spatial distribution, frequency and trends over 1980–2023; results are compared with ERA5-Land-based detections.\n\n\n\nFunded by: Adıyaman University Scientific Research Projects (BAP), MÜFMAP/2026-0001 Principal investigator: Assoc. Prof. Dr. Musa Eşit · Co-investigators: Res. Asst. İslam Yaşa, Prof. Dr. Mehmet İshak Yüce, Assoc. Prof. Dr. İbrahim Halil Deger\nTrend analysis of 1-, 3-, 7-, 30- and 90-day annual minimum and maximum flows at 15 DSİ/EİE gauging stations (daily discharge, 1954–2019) using Mann-Kendall, Spearman’s rho, ITA and Wilcoxon tests; drought–flood transitions and threshold sensitivity."
-  },
-  {
-    "objectID": "projects.html#ongoing-projects",
-    "href": "projects.html#ongoing-projects",
-    "title": "Projects",
-    "section": "",
-    "text": "Funded by: Hasan Kalyoncu University Scientific Research Projects (BAP) · Period: 16 Nov 2026 – 16 Jan 2028 (14 months) · Budget: 300,000 TL Principal investigator: Assoc. Prof. Dr. İbrahim Halil Deger · Researchers: Prof. Dr. Mehmet İshak Yüce, Prof. Dr. Recep Demirci, Assoc. Prof. Dr. Musa Eşit, Res. Asst. İslam Yaşa\nProducing univariate and bivariate drought risk maps for Southeastern Anatolia by jointly modelling the duration and severity of meteorological droughts with two-dimensional copula functions, using data from the region’s weather stations (Adıyaman, Gaziantep, Kilis, Birecik, Şanlıurfa, Akçakale, Siverek, Diyarbakır, Batman, Siirt, Mardin and Cizre). Announcement\n\n\n\nFunded by: TÜBİTAK 1002-A Rapid Support Programme (Grant No. 126Y252) · Started: August 2026 Principal investigator: Assoc. Prof. Dr. Musa Eşit · Researchers: Prof. Dr. Mehmet İshak Yüce, Assoc. Prof. Dr. İbrahim Halil Deger, Res. Asst. İslam Yaşa\nDetecting flash droughts that develop within weeks across Türkiye using GLEAM soil moisture, validating them with the SPEI, and determining their spatial distribution, frequency and trends over 1980–2023; results are compared with ERA5-Land-based detections.\n\n\n\nFunded by: Adıyaman University Scientific Research Projects (BAP), MÜFMAP/2026-0001 Principal investigator: Assoc. Prof. Dr. Musa Eşit · Co-investigators: Res. Asst. İslam Yaşa, Prof. Dr. Mehmet İshak Yüce, Assoc. Prof. Dr. İbrahim Halil Deger\nTrend analysis of 1-, 3-, 7-, 30- and 90-day annual minimum and maximum flows at 15 DSİ/EİE gauging stations (daily discharge, 1954–2019) using Mann-Kendall, Spearman’s rho, ITA and Wilcoxon tests; drought–flood transitions and threshold sensitivity."
-  },
-  {
-    "objectID": "projects.html#completed-projects",
-    "href": "projects.html#completed-projects",
-    "title": "Projects",
-    "section": "Completed projects",
-    "text": "Completed projects\n\n\n\n\n\n\n\nProject\nPeriod\n\n\n\n\nDrought Risk Mapping of the Middle Euphrates, Kızılırmak and Yeşilırmak Basins Using Copula Functions\n2020–2025\n\n\nDevelopment of a Machine Learning-Based Model for Predicting Climate Parameters\n2024–2025\n\n\nDrought and Low-Flow Analysis in Hydrological Basins\n2015–2019"
-  },
-  {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "News from our group, short summaries of our work and notes on methods.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nDrought is increasing even without less rain: the role of temperature\n\n\n\n\n\n\npublication\n\n\ndrought\n\n\nclimate change\n\n\n\nOur new paper in Physics and Chemistry of the Earth shows that the rise in drought frequency in Türkiye since the late 1990s comes mainly from warming-driven evaporative demand.\n\n\n\n\n\n28 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nWe were at COP31: low flows in the Yeşilırmak Basin\n\n\n\n\n\n\nnews\n\n\nCOP31\n\n\nstreamflow\n\n\n\nAt COP31 Antalya, we presented findings from our BAP project on low-flow trends in the Yeşilırmak Basin at the YÖK pavilion.\n\n\n\n\n\n28 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nDrought risk maps for Southeastern Anatolia: our BAP project is funded\n\n\n\n\n\n\nnews\n\n\nproject\n\n\ncopula\n\n\n\nOur project led by Assoc. Prof. Dr. İbrahim Halil Deger will be funded by Hasan Kalyoncu University with a budget of 300,000 TL.\n\n\n\n\n\n15 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nFlash droughts are increasing in Türkiye: presented at COP31\n\n\n\n\n\n\nnews\n\n\nflash drought\n\n\nCOP31\n\n\n\nFirst results from our TÜBİTAK 1002-A project: growing-season flash drought frequency rose by 27.5% over the last 30 years. We presented the study at the YÖK pavilion at COP31.\n\n\n\n\n\n12 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nTürkiye’s vegetation calendar and its climate sensitivity\n\n\n\n\n\n\npublication\n\n\nphenology\n\n\nvegetation\n\n\n\nOur new paper in Ecosystems finds three distinct vegetation calendars in Türkiye and shows that highland ecosystems are the most sensitive to summer drought and heat.\n\n\n\n\n\n7 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nSnow loads in northeastern Türkiye: is the standard enough?\n\n\n\n\n\n\npublication\n\n\nsnow\n\n\nengineering\n\n\n\nOur new paper shows that snow loads estimated from 1950–2023 data at nine stations exceed the TS EN 1991-1-3 values at every station.\n\n\n\n\n\n6 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nOur work and the Sustainable Development Goals\n\n\n\n\n\n\nnews\n\n\nsustainability\n\n\n\nOur group’s work is linked to six of the United Nations Sustainable Development Goals.\n\n\n\n\n\n5 November 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to the Climate and Environment Group blog\n\n\n\n\n\n\nnews\n\n\n\nHere we will share news from our work, short summaries of our papers and notes on methods.\n\n\n\n\n\n10 October 2026\n\n\nAssoc. Prof. Dr. Musa Eşit\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "blog/2026-11-28-temperature-drought/index.html",
-    "href": "blog/2026-11-28-temperature-drought/index.html",
-    "title": "Drought is increasing even without less rain: the role of temperature",
-    "section": "",
-    "text": "In a warming world, droughts can become more frequent even if precipitation does not change, because higher temperatures raise the amount of water the atmosphere draws from soil and plants: the evaporative demand. In our new paper in Physics and Chemistry of the Earth, we measured how large this effect is in Türkiye."
-  },
-  {
-    "objectID": "blog/2026-11-28-temperature-drought/index.html#how-we-did-it",
-    "href": "blog/2026-11-28-temperature-drought/index.html#how-we-did-it",
-    "title": "Drought is increasing even without less rain: the role of temperature",
-    "section": "How we did it",
-    "text": "How we did it\nWe used data from 189 MGM stations for 1965–2025 and computed the frequency of drought months with two indices:\n\nSPI: based on precipitation only.\nSPEI: also accounts for potential evapotranspiration (PET), i.e. evaporative demand.\n\nWe compared the two at 1-, 3- and 12-month timescales with 1965–1994 as the reference period, tested trends with a variance-corrected Mann-Kendall test, and expressed results as shares of the national area using Thiessen polygons. To isolate the effect of temperature, we also computed a counterfactual SPEI in which PET is fixed at its reference climatology."
-  },
-  {
-    "objectID": "blog/2026-11-28-temperature-drought/index.html#what-we-found",
-    "href": "blog/2026-11-28-temperature-drought/index.html#what-we-found",
-    "title": "Drought is increasing even without less rain: the role of temperature",
-    "section": "What we found",
-    "text": "What we found\n\nTemperature rose over 98% of the country, with a change year of 1998 at most stations.\nPrecipitation-based drought barely increased; drought that counts evaporation increased widely: SPI drought frequency rose over only 3–13% of the area, SPEI drought frequency over 53–80%.\nThe difference points the same way everywhere: the drought driver index (ΔZ), which measures the gap between the two, was positive over 92–93% of the area and in every region, season and timescale.\nThe contribution of evaporative demand grew: in the counterfactual analysis, the PET contribution increased significantly over 67–75% of the area. The same precipitation yields more drought months under higher PET.\nThe result does not depend on the PET method: the sign of ΔZ was the same with Hargreaves and Thornthwaite PET, though its magnitude and the regional ranking depended on the method.\n\n\n\n\nTrend in drought-month frequency, 1965–2025 (Mann-Kendall Z). Top: precipitation-only SPI; bottom: SPEI, which also accounts for evaporative demand; left to right: 1-, 3- and 12-month timescales. Red shades show increases; black outlines mark significant trends. Source: Eşit et al. (2027), Fig. 3."
-  },
-  {
-    "objectID": "blog/2026-11-28-temperature-drought/index.html#why-the-reference-period-matters",
-    "href": "blog/2026-11-28-temperature-drought/index.html#why-the-reference-period-matters",
-    "title": "Drought is increasing even without less rain: the role of temperature",
-    "section": "Why the reference period matters",
-    "text": "Why the reference period matters\nDrought indices are computed against a reference period. Moving the reference period from 1965–1994 to 1996–2025 reduced SPEI-12 drought frequency in 2011–2025 from 40.6% to 23.1%. Using a recent reference period can partly hide the effect of warming, so drought monitoring systems need to choose their reference period deliberately."
-  },
-  {
-    "objectID": "blog/2026-11-28-temperature-drought/index.html#why-it-matters",
-    "href": "blog/2026-11-28-temperature-drought/index.html#why-it-matters",
-    "title": "Drought is increasing even without less rain: the role of temperature",
-    "section": "Why it matters",
-    "text": "Why it matters\nTürkiye is part of the rapidly warming Eastern Mediterranean. Our results show that the increase in drought frequency since the late 1990s is consistent with a dominant contribution from warming-driven evaporative demand rather than precipitation deficits. Drought monitoring based on precipitation alone can miss much of this increase."
-  },
-  {
-    "objectID": "blog/2026-11-28-temperature-drought/index.html#the-paper",
-    "href": "blog/2026-11-28-temperature-drought/index.html#the-paper",
-    "title": "Drought is increasing even without less rain: the role of temperature",
-    "section": "The paper",
-    "text": "The paper\nEşit M, Yaşa İ, Yüce Mİ, Değer İH (2027). Temperature-driven amplification of drought under shifting hydroclimatic regimes across Türkiye. Physics and Chemistry of the Earth, 145: 105032. doi:10.1016/j.pce.2026.105032"
-  },
-  {
-    "objectID": "blog/2026-11-12-flash-drought-cop31/index.html",
-    "href": "blog/2026-11-12-flash-drought-cop31/index.html",
-    "title": "Flash droughts are increasing in Türkiye: presented at COP31",
-    "section": "",
-    "text": "Our study presenting the first results of our flash drought project, supported by TÜBİTAK under the 1002-A programme (Grant No. 126Y252), was accepted for presentation at the YÖK pavilion at COP31.\nStudy: Increasing Flash Drought Frequency over Türkiye: A 61-Year Growing-Season Climatology (1965–2025)\nAuthors: İbrahim Halil Deger, Musa Eşit, İslam Yaşa, Mehmet İshak Yüce, Sercan Yalçın"
-  },
-  {
-    "objectID": "blog/2026-11-12-flash-drought-cop31/index.html#presentation-at-cop31",
-    "href": "blog/2026-11-12-flash-drought-cop31/index.html#presentation-at-cop31",
-    "title": "Flash droughts are increasing in Türkiye: presented at COP31",
-    "section": "Presentation at COP31",
-    "text": "Presentation at COP31\nUpdate, 28 November 2026: Assoc. Prof. Dr. İbrahim Halil Deger presented the study at the YÖK pavilion at COP31, held in Antalya on 9–20 November 2026.\n\n\n\n\n\n\n\n\n\nAssoc. Prof. Dr. İbrahim Halil Deger presenting the poster to visitors at the YÖK pavilion\n\n\n\n\n\n\n\nCOP31 Antalya"
-  },
-  {
-    "objectID": "blog/2026-11-12-flash-drought-cop31/index.html#what-is-a-flash-drought",
-    "href": "blog/2026-11-12-flash-drought-cop31/index.html#what-is-a-flash-drought",
-    "title": "Flash droughts are increasing in Türkiye: presented at COP31",
-    "section": "What is a flash drought?",
-    "text": "What is a flash drought?\nA conventional drought develops slowly over months. In a flash drought, soil moisture drops rapidly within a few weeks. During the growing season this is a serious threat to crops and vegetation."
-  },
-  {
-    "objectID": "blog/2026-11-12-flash-drought-cop31/index.html#what-we-found",
-    "href": "blog/2026-11-12-flash-drought-cop31/index.html#what-we-found",
-    "title": "Flash droughts are increasing in Türkiye: presented at COP31",
-    "section": "What we found",
-    "text": "What we found\nWe analyzed ERA5-Land root-zone soil moisture (0–100 cm) for April–September of 1965–2025 across 8,085 land cells in Türkiye.\n\nFlash drought frequency rose by 27.5%: from 0.210 events per year in 1965–1994 to 0.268 in 1995–2025. The increase is statistically significant (Mann-Kendall Z = 2.61, p = 0.009).\nMost frequent in Eastern Anatolia and the Black Sea: 0.53 events per year in Eastern Anatolia and 0.34 in the Black Sea region; least frequent in the Southeast (0.08) and the Aegean (0.10).\nSignificant increases in the west and south: Marmara (+95%), Southeast (+51%), Central Anatolia (+61%), Aegean (+12%) and Mediterranean (+16%). Changes in Eastern Anatolia and the Black Sea are not significant.\nHeat-driven events are increasing: heat-driven flash droughts (Z = 3.97) and compound hot-and-dry events (Z = 3.25) increased significantly. Events caused only by a precipitation deficit show no significant increase.\nConsistent with station data: at 190 MGM stations, SPEI-1 indicated drought at the onset of 65% of flash droughts and 96% of compound events, compared with 53% in randomly chosen years.\n\n\n\n\nThe poster we presented at COP31"
-  },
-  {
-    "objectID": "blog/2026-11-12-flash-drought-cop31/index.html#conclusion",
-    "href": "blog/2026-11-12-flash-drought-cop31/index.html#conclusion",
-    "title": "Flash droughts are increasing in Türkiye: presented at COP31",
-    "section": "Conclusion",
-    "text": "Conclusion\nThe increase in flash droughts coincides with rising temperature and vapour pressure deficit (VPD). This study did not separate natural and human contributions.\nFor more on the project, see our Projects page."
-  },
-  {
-    "objectID": "blog/2026-11-28-cop31-yesilirmak/index.html",
-    "href": "blog/2026-11-28-cop31-yesilirmak/index.html",
-    "title": "We were at COP31: low flows in the Yeşilırmak Basin",
-    "section": "",
-    "text": "At COP31 (Antalya, 9–20 November 2026), we presented findings from our Yeşilırmak project, funded by Adıyaman University BAP (MÜFMAP/2026-0001), as a digital poster at the pavilion of Türkiye’s Council of Higher Education (YÖK).\nPoster: Determination of Temporal and Spatial Trends in Low Flows in the Yeşilırmak Basin: The Effect of Short- and Long-Term Persistence\nAuthors: Musa Eşit, İslam Yaşa, Mehmet İshak Yüce, İbrahim Halil Deger"
-  },
-  {
-    "objectID": "blog/2026-11-28-cop31-yesilirmak/index.html#what-the-poster-showed",
-    "href": "blog/2026-11-28-cop31-yesilirmak/index.html#what-the-poster-showed",
-    "title": "We were at COP31: low flows in the Yeşilırmak Basin",
-    "section": "What the poster showed",
-    "text": "What the poster showed\nWe analyzed 1-, 3-, 7-, 30- and 90-day annual minimum flows at 15 gauging stations (1954–2019) in the 36,114 km² Yeşilırmak Basin, testing trends with Mann-Kendall (with Sen’s slope), Spearman’s rho, ITA and Wilcoxon. Data came from DSİ and EİE.\n\nLow flows are mostly decreasing: across 75 station–duration combinations, Mann-Kendall found 24 significant decreases and 7 significant increases; 9 of 15 stations show a net decrease.\nSharpest decline at short durations: the decrease is strongest in the 1- to 7-day minima.\nSpatially heterogeneous: some stations decrease consistently across most windows, while others show increases.\nHigh flows declined more: annual maximum flows showed 24 decreases and no Mann-Kendall increase, with 12 of 15 stations net decreasing. The decline in low flows is milder."
-  },
-  {
-    "objectID": "blog/2026-11-28-cop31-yesilirmak/index.html#whats-next",
-    "href": "blog/2026-11-28-cop31-yesilirmak/index.html#whats-next",
-    "title": "We were at COP31: low flows in the Yeşilırmak Basin",
-    "section": "What’s next",
-    "text": "What’s next\nThese counts assume independent annual values. Serial correlation and long-term persistence can overstate significance, so next we will apply Mann-Kendall tests corrected for these effects.\nFor more on the project, see our Projects page."
-  },
-  {
-    "objectID": "blog/2026-10-10-welcome/index.html",
-    "href": "blog/2026-10-10-welcome/index.html",
-    "title": "Welcome to the Climate and Environment Group blog",
-    "section": "",
-    "text": "The Climate and Environment Group has launched its website and blog. We are researchers from several universities working on drought, climate change and water resources.\nOn this blog we will share:\n\nNew publications: short, non-technical summaries of what our papers found.\nProjects: updates from our ongoing projects, such as the TÜBİTAK 1002-A flash drought project that started in August 2026.\nMethod notes: practical lessons from working with SPI/SPEI, copula analysis and innovative trend analysis (ITA, RW-ITA).\nEvents: congresses, seminars and announcements for students.\n\nFor questions or collaboration, please reach us via the Contact page."
-  },
-  {
-    "objectID": "methods.html",
-    "href": "methods.html",
-    "title": "Methods",
-    "section": "",
-    "text": "SPI (Standardized Precipitation Index) and SPEI (Standardized Precipitation-Evapotranspiration Index). We track precipitation deficits and the effect of temperature at different time scales (e.g. 3, 6 and 12 months), and use rolling-window SPI/SPEI to study how drought regimes change.\n\n\n\nWe identify drought at streamflow gauging stations with the SDI (Streamflow Drought Index) and study low and high flows and transitions between drought and flood.\n\n\n\nWe detect flash droughts that develop within weeks using soil moisture data, validate them with the SPEI, and assess their effects on vegetation."
-  },
-  {
-    "objectID": "methods.html#drought-indices",
-    "href": "methods.html#drought-indices",
-    "title": "Methods",
-    "section": "",
-    "text": "SPI (Standardized Precipitation Index) and SPEI (Standardized Precipitation-Evapotranspiration Index). We track precipitation deficits and the effect of temperature at different time scales (e.g. 3, 6 and 12 months), and use rolling-window SPI/SPEI to study how drought regimes change.\n\n\n\nWe identify drought at streamflow gauging stations with the SDI (Streamflow Drought Index) and study low and high flows and transitions between drought and flood.\n\n\n\nWe detect flash droughts that develop within weeks using soil moisture data, validate them with the SPEI, and assess their effects on vegetation."
-  },
-  {
-    "objectID": "methods.html#drought-events-and-frequency-analysis",
-    "href": "methods.html#drought-events-and-frequency-analysis",
-    "title": "Methods",
-    "section": "Drought events and frequency analysis",
-    "text": "Drought events and frequency analysis\nWe describe each drought event by its duration, severity, intensity and peak. Because duration and severity are linked, we use copula functions for bivariate frequency analysis and compute univariate, bivariate and conditional return periods. From these we produce basin-scale drought risk maps."
-  },
-  {
-    "objectID": "methods.html#trend-and-change-analysis",
-    "href": "methods.html#trend-and-change-analysis",
-    "title": "Methods",
-    "section": "Trend and change analysis",
-    "text": "Trend and change analysis\n\n\n\n\n\n\n\nMethod\nWhat we use it for\n\n\n\n\nMann-Kendall and Spearman’s rho\nStatistical significance of a trend\n\n\nSen’s slope\nMagnitude of a trend (units per year)\n\n\nInnovative trend analysis (ITA, IPTA)\nSeparate trends in low, medium and high values\n\n\nRolling-window ITA (RW-ITA)\nDetecting hidden trends whose direction changes over time\n\n\nHomogeneity and change-point tests\nFinding breaks and abrupt shifts in a series\n\n\n\nRW-ITA was developed by our group: Eşit et al. (2026), Water Resources Management."
-  },
-  {
-    "objectID": "methods.html#machine-learning-and-forecasting",
-    "href": "methods.html#machine-learning-and-forecasting",
-    "title": "Methods",
-    "section": "Machine learning and forecasting",
-    "text": "Machine learning and forecasting\nWe use artificial neural networks, deep learning and feature selection to estimate climate parameters and drought indices. We also work on seasonal to multi-year forecasting of soil moisture drought."
-  },
-  {
-    "objectID": "methods.html#data-sources",
-    "href": "methods.html#data-sources",
-    "title": "Methods",
-    "section": "Data sources",
-    "text": "Data sources\n\n\n\nSource\nData\n\n\n\n\nTurkish State Meteorological Service (MGM)\nPrecipitation and temperature at weather stations\n\n\nDSİ / EİE\nDaily discharge at streamflow gauging stations\n\n\nERA5 / ERA5-Land\nHourly and monthly reanalysis\n\n\nGLEAM\nSatellite-based soil moisture and evaporation\n\n\nCHIRPS\nMerged satellite and station precipitation\n\n\nCMIP6\nFuture climate scenarios"
-  },
-  {
-    "objectID": "team.html",
-    "href": "team.html",
-    "title": "Team",
-    "section": "",
-    "text": "Group Leader\nAdıyaman University Drought, trend analysis and copula methods mesit@adiyaman.edu.tr · Google Scholar\n\n\n\n\n\n\nProfessor\nGaziantep University yuce@gantep.edu.tr\n\n\n\n\n\n\nAssociate Professor\nHasan Kalyoncu University ibrahim.deger@hku.edu.tr\n\n\n\n\n\n\nResearch Assistant\nOndokuz Mayıs University islam.yasa@omu.edu.tr"
-  },
-  {
-    "objectID": "team.html#members",
-    "href": "team.html#members",
-    "title": "Team",
-    "section": "",
-    "text": "Group Leader\nAdıyaman University Drought, trend analysis and copula methods mesit@adiyaman.edu.tr · Google Scholar\n\n\n\n\n\n\nProfessor\nGaziantep University yuce@gantep.edu.tr\n\n\n\n\n\n\nAssociate Professor\nHasan Kalyoncu University ibrahim.deger@hku.edu.tr\n\n\n\n\n\n\nResearch Assistant\nOndokuz Mayıs University islam.yasa@omu.edu.tr"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Climate and Environment Group",
-    "section": "",
-    "text": "Drought · Climate Change · Water Resources\nClimate and Environment Group\nWe are a multi-university research group working on drought, climate change and water resources using station and gridded data.\nOur projects Publications"
-  },
-  {
-    "objectID": "index.html#research-areas",
-    "href": "index.html#research-areas",
-    "title": "Climate and Environment Group",
-    "section": "Research areas",
-    "text": "Research areas\n\n\nDrought analysis\nSPI and SPEI indices, drought event duration, severity and intensity, multivariate (copula) frequency analysis.\n\n\nTrends and variability\nTrend detection in precipitation, temperature and streamflow series with Mann-Kendall, Sen’s slope, innovative trend analysis (ITA, IPTA) and rolling-window RW-ITA.\n\n\nClimate projections\nRegional assessments using CMIP6 scenarios, ERA5 reanalysis and CHIRPS precipitation.\n\n\nSoil moisture and streamflow\nFlash drought, soil moisture and vegetation response; low/high flows and drought–flood transitions."
-  },
-  {
-    "objectID": "index.html#consulting-for-organizations",
-    "href": "index.html#consulting-for-organizations",
-    "title": "Climate and Environment Group",
-    "section": "Consulting for organizations",
-    "text": "Consulting for organizations\nWe prepare drought risk, streamflow and extreme rainfall analyses and climate change impact reports for municipalities, water utilities, and agriculture, energy and insurance companies.\nOur consulting services"
-  },
-  {
-    "objectID": "index.html#news",
-    "href": "index.html#news",
-    "title": "Climate and Environment Group",
-    "section": "News",
-    "text": "News\n\nNovember 2026: At the YÖK pavilion at COP31, Assoc. Prof. Dr. İbrahim Halil Deger presented our TÜBİTAK 1002-A flash drought study. Blog post\nNovember 2026: At COP31 (Antalya, 9–20 November 2026), we presented the findings of our BAP project on low-flow trends in the Yeşilırmak Basin as a poster at the YÖK pavilion. Blog post\nNovember 2026: Our paper showing that the rise in drought frequency in Türkiye comes mainly from warming-driven evaporative demand was published in Physics and Chemistry of the Earth. Blog post\nNovember 2026: Our project on univariate and bivariate meteorological drought risk maps of Southeastern Anatolia using two-dimensional copula functions, led by Assoc. Prof. Dr. İbrahim Halil Deger, was awarded 300,000 TL by the Hasan Kalyoncu University Scientific Research Projects (BAP) programme. Blog post\nNovember 2026: Our study “Increasing Flash Drought Frequency over Türkiye: A 61-Year Growing-Season Climatology (1965–2025)”, which presents findings from our TÜBİTAK 1002-A flash drought project, was accepted for presentation at the YÖK pavilion at COP31. It shows that growing-season flash drought frequency in Türkiye rose by 27.5% between 1965–1994 and 1995–2025. Blog post\nNovember 2026: Our paper on the phenological regimes of Türkiye and their climate sensitivity was published in Ecosystems. Blog post\nNovember 2026: Our paper on annual maximum snow depth and a reassessment of design snow loads in northeastern Türkiye was published in Pure and Applied Geophysics. Blog post\nNovember 2026: According to Scopus, our work is linked to six Sustainable Development Goals. Blog post\nOctober 2026: Our paper comparing rolling-window Mann-Kendall and innovative trend analysis methods was accepted for the 13th National Hydrology Congress (Gebze Technical University, 14–17 October 2026).\nAugust 2026: Our TÜBİTAK 1002-A project on flash droughts in Türkiye using GLEAM soil moisture and the SPEI has started. Projects\n2026: Our paper introducing Rolling Window Innovative Trend Analysis (RW-ITA) was published in Water Resources Management. doi:10.1007/s11269-026-04831-9"
+    "text": "The Climate and Environment Group brings together researchers from several universities. Team members and their email addresses are listed on the Team page.\nGeneral contact: Assoc. Prof. Dr. Musa Eşit Division of Hydraulics, Department of Civil Engineering Faculty of Engineering, Adıyaman University, Adıyaman, Türkiye mesit@adiyaman.edu.tr\nFor graduate study or collaboration, please get in touch by email."
   }
 ]

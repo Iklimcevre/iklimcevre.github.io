@@ -147,46 +147,18 @@
     "text": "Grubumuzun kuraklık, su kaynakları ve iklim değişikliği üzerine yaptığı çalışmalar, Scopus verilerine göre Birleşmiş Milletler’in şu Sürdürülebilir Kalkınma Amaçları (SKA) ile ilişkilendiriliyor:\n\nAmaç 6: Temiz Su ve Sanitasyon\nAmaç 8: İnsana Yakışır İş ve Ekonomik Büyüme\nAmaç 11: Sürdürülebilir Şehirler ve Topluluklar\nAmaç 13: İklim Eylemi\nAmaç 14: Sudaki Yaşam\nAmaç 17: Amaçlar için Ortaklıklar\n\n\n\n\nEkibimiz ve çalışmalarımızın ilişkilendirildiği Sürdürülebilir Kalkınma Amaçları\n\n\nKuraklık riskini, akımlardaki değişimi ve iklim değişikliğinin etkilerini ölçen çalışmalarımızın, su kaynaklarının yönetiminden şehirlerin iklime uyumuna kadar geniş bir alanda karar vericilere katkı sunmasını hedefliyoruz."
   },
   {
-    "objectID": "danismanlik.html",
-    "href": "danismanlik.html",
-    "title": "Danışmanlık",
+    "objectID": "iklim-haritasi.html",
+    "href": "iklim-haritasi.html",
+    "title": "İklim Haritası",
     "section": "",
-    "text": "Ekibimiz kuraklık, hidroloji ve iklim değişikliği üzerine yayımlanmış 68 çalışmanın ve TÜBİTAK ile üniversite destekli projelerin birikimini kurumlara sunuyor. Ölçülebilir veriye dayanan, hakemli yayınlarda kullandığımız yöntemlerle hazırlanmış analizler ve raporlar üretiyoruz."
+    "text": "Tek yıl: Seçtiğiniz yıl ve dönemde her istasyonda sıcaklığın ya da yağışın 1991–2020 normalinden ne kadar saptığını gösterir. Sıcaklık için fark °C, yağış için normale göre yüzde olarak verilir.\nEğilim 1965–2025: Her istasyondaki uzun dönemli değişimi Sen eğimi ile on yıl başına gösterir. Kalın çerçeveli istasyonlarda eğilim Mann-Kendall testine göre %95 güvenle anlamlıdır.\nKış, bir önceki yılın Aralık ayı ile o yılın Ocak ve Şubat aylarından oluşur. Normal yağışı 5 mm’nin altında kalan çok kurak dönemlerde yüzde hesaplanmaz; bu istasyonlar gri gösterilir.\nTürkiye ortalaması, istasyonların ağırlıksız ortalamasıdır.\n\nVeri: Meteoroloji Genel Müdürlüğü (MGM), 189 istasyon, aylık toplam yağış ve ortalama sıcaklık, 1965–2025. Sitede ham ölçümler yer almaz; yalnızca normale göre farklar ve eğilimler gösterilir. Hesaplamalar İklim ve Çevre Grubu tarafından yapılmıştır. Harita sınırı: Natural Earth."
   },
   {
-    "objectID": "danismanlik.html#çalışabileceğimiz-konular",
-    "href": "danismanlik.html#çalışabileceğimiz-konular",
-    "title": "Danışmanlık",
-    "section": "Çalışabileceğimiz konular",
-    "text": "Çalışabileceğimiz konular\n\n\nKuraklık riski\nBir il, havza ya da tesis için meteorolojik ve hidrolojik kuraklık analizi; kuraklık şiddeti, süresi ve tekerrür süreleri; kuraklık risk haritaları.\n\n\nSu kaynakları ve akımlar\nAkım verileriyle düşük ve yüksek akım analizi, düşük akım frekans analizi, su temini ve çevresel akış değerlendirmesine yönelik hidrolojik altlıklar.\n\n\nTaşkın ve aşırı yağış\nYağış şiddet-süre-tekerrür eğrileri, aşırı yağış olaylarında eğilim analizi, kuraklık ile taşkın arasındaki geçişlerin değerlendirilmesi.\n\n\nİklim değişikliği etkisi\nCMIP6 senaryolarıyla bir bölge ya da yatırım için gelecek yağış, sıcaklık ve kuraklık koşullarının değerlendirilmesi; uzun dönemli eğilim analizleri.\n\n\nTarım ve toprak nemi\nToprak nemi ve bitki örtüsü verileriyle tarımsal kuraklık izleme, ani kuraklık riski ve sulama planlamasına yönelik analizler.\n\n\nVeri ve tahmin modelleri\nİstasyon, uydu ve yeniden analiz verilerinin (MGM, ERA5-Land, GLEAM, CHIRPS) derlenmesi ve doğrulanması; makine öğrenmesi tabanlı tahmin modelleri."
-  },
-  {
-    "objectID": "danismanlik.html#kimler-için",
-    "href": "danismanlik.html#kimler-için",
-    "title": "Danışmanlık",
-    "section": "Kimler için",
-    "text": "Kimler için\n\n\n\n\n\n\n\nSektör\nÖrnek ihtiyaç\n\n\n\n\nBelediyeler ve su idareleri\nİçme suyu kaynaklarında kuraklık riski, yağmur suyu altyapısı için yağış eğrileri\n\n\nTarım ve gıda şirketleri\nÜretim bölgelerinde kuraklık sıklığı ve iklim değişikliğinin verime olası etkisi\n\n\nEnerji (HES, GES, RES)\nAkım ve yağış eğilimleri, uzun dönemli su potansiyeli\n\n\nSigorta ve finans\nKuraklık ve aşırı yağış olaylarının tekerrür süreleri, iklim riski raporlaması\n\n\nİnşaat ve mühendislik firmaları\nProje sahası için hidrolojik ve iklimsel altlık raporları\n\n\nKalkınma ajansları ve kamu kurumları\nBölgesel kuraklık eylem planlarına bilimsel destek"
-  },
-  {
-    "objectID": "danismanlik.html#neler-teslim-ediyoruz",
-    "href": "danismanlik.html#neler-teslim-ediyoruz",
-    "title": "Danışmanlık",
-    "section": "Neler teslim ediyoruz",
-    "text": "Neler teslim ediyoruz\n\nTeknik rapor: Kullanılan veri, yöntem, bulgular ve önerileri içeren, kurumun karar sürecinde kullanabileceği rapor.\nHarita ve grafikler: Kuraklık risk haritaları, eğilim grafikleri, tekerrür eğrileri.\nVeri setleri: Analizlerde kullanılan ve üretilen, temizlenmiş ve belgelenmiş veriler.\nSunum ve eğitim: Bulguların kurum ekibine sunulması; kuraklık indisleri ve eğilim analizi üzerine uygulamalı eğitim.\nOrtak proje: TÜBİTAK, kalkınma ajansı ve AB çağrıları için ortak proje hazırlama ve yürütme."
-  },
-  {
-    "objectID": "danismanlik.html#nasıl-çalışıyoruz",
-    "href": "danismanlik.html#nasıl-çalışıyoruz",
-    "title": "Danışmanlık",
-    "section": "Nasıl çalışıyoruz",
-    "text": "Nasıl çalışıyoruz\n\nÖn görüşme: İhtiyacınızı ve elinizdeki veriyi konuşuyoruz.\nKapsam ve teklif: Yöntemi, teslim edilecek çıktıları ve takvimi yazılı olarak öneriyoruz.\nAnaliz: Veriyi derleyip analizleri yapıyor, ara sonuçları sizinle paylaşıyoruz.\nRapor ve sunum: Sonuçları rapor halinde teslim edip ekibinize sunuyoruz."
-  },
-  {
-    "objectID": "danismanlik.html#iletişim",
-    "href": "danismanlik.html#iletişim",
-    "title": "Danışmanlık",
-    "section": "İletişim",
-    "text": "İletişim\nDanışmanlık talepleriniz için: Doç. Dr. Musa Eşit, mesit@adiyaman.edu.tr"
+    "objectID": "iklim-haritasi.html#bu-harita-neyi-gösteriyor",
+    "href": "iklim-haritasi.html#bu-harita-neyi-gösteriyor",
+    "title": "İklim Haritası",
+    "section": "",
+    "text": "Tek yıl: Seçtiğiniz yıl ve dönemde her istasyonda sıcaklığın ya da yağışın 1991–2020 normalinden ne kadar saptığını gösterir. Sıcaklık için fark °C, yağış için normale göre yüzde olarak verilir.\nEğilim 1965–2025: Her istasyondaki uzun dönemli değişimi Sen eğimi ile on yıl başına gösterir. Kalın çerçeveli istasyonlarda eğilim Mann-Kendall testine göre %95 güvenle anlamlıdır.\nKış, bir önceki yılın Aralık ayı ile o yılın Ocak ve Şubat aylarından oluşur. Normal yağışı 5 mm’nin altında kalan çok kurak dönemlerde yüzde hesaplanmaz; bu istasyonlar gri gösterilir.\nTürkiye ortalaması, istasyonların ağırlıksız ortalamasıdır.\n\nVeri: Meteoroloji Genel Müdürlüğü (MGM), 189 istasyon, aylık toplam yağış ve ortalama sıcaklık, 1965–2025. Sitede ham ölçümler yer almaz; yalnızca normale göre farklar ve eğilimler gösterilir. Hesaplamalar İklim ve Çevre Grubu tarafından yapılmıştır. Harita sınırı: Natural Earth."
   },
   {
     "objectID": "yontemler.html",
@@ -229,6 +201,48 @@
     "title": "Yöntemler",
     "section": "Veri kaynakları",
     "text": "Veri kaynakları\n\n\n\nKaynak\nVeri\n\n\n\n\nMGM\nMeteoroloji istasyonlarının yağış ve sıcaklık gözlemleri\n\n\nDSİ / EİE\nAkım gözlem istasyonlarının günlük debileri\n\n\nERA5 / ERA5-Land\nSaatlik ve aylık yeniden analiz verileri\n\n\nGLEAM\nUydu tabanlı toprak nemi ve buharlaşma\n\n\nCHIRPS\nUydu ve istasyon birleşik yağış verisi\n\n\nCMIP6\nGelecek iklim senaryoları"
+  },
+  {
+    "objectID": "danismanlik.html",
+    "href": "danismanlik.html",
+    "title": "Danışmanlık",
+    "section": "",
+    "text": "Ekibimiz kuraklık, hidroloji ve iklim değişikliği üzerine yayımlanmış 68 çalışmanın ve TÜBİTAK ile üniversite destekli projelerin birikimini kurumlara sunuyor. Ölçülebilir veriye dayanan, hakemli yayınlarda kullandığımız yöntemlerle hazırlanmış analizler ve raporlar üretiyoruz."
+  },
+  {
+    "objectID": "danismanlik.html#çalışabileceğimiz-konular",
+    "href": "danismanlik.html#çalışabileceğimiz-konular",
+    "title": "Danışmanlık",
+    "section": "Çalışabileceğimiz konular",
+    "text": "Çalışabileceğimiz konular\n\n\nKuraklık riski\nBir il, havza ya da tesis için meteorolojik ve hidrolojik kuraklık analizi; kuraklık şiddeti, süresi ve tekerrür süreleri; kuraklık risk haritaları.\n\n\nSu kaynakları ve akımlar\nAkım verileriyle düşük ve yüksek akım analizi, düşük akım frekans analizi, su temini ve çevresel akış değerlendirmesine yönelik hidrolojik altlıklar.\n\n\nTaşkın ve aşırı yağış\nYağış şiddet-süre-tekerrür eğrileri, aşırı yağış olaylarında eğilim analizi, kuraklık ile taşkın arasındaki geçişlerin değerlendirilmesi.\n\n\nİklim değişikliği etkisi\nCMIP6 senaryolarıyla bir bölge ya da yatırım için gelecek yağış, sıcaklık ve kuraklık koşullarının değerlendirilmesi; uzun dönemli eğilim analizleri.\n\n\nTarım ve toprak nemi\nToprak nemi ve bitki örtüsü verileriyle tarımsal kuraklık izleme, ani kuraklık riski ve sulama planlamasına yönelik analizler.\n\n\nVeri ve tahmin modelleri\nİstasyon, uydu ve yeniden analiz verilerinin (MGM, ERA5-Land, GLEAM, CHIRPS) derlenmesi ve doğrulanması; makine öğrenmesi tabanlı tahmin modelleri."
+  },
+  {
+    "objectID": "danismanlik.html#kimler-için",
+    "href": "danismanlik.html#kimler-için",
+    "title": "Danışmanlık",
+    "section": "Kimler için",
+    "text": "Kimler için\n\n\n\n\n\n\n\nSektör\nÖrnek ihtiyaç\n\n\n\n\nBelediyeler ve su idareleri\nİçme suyu kaynaklarında kuraklık riski, yağmur suyu altyapısı için yağış eğrileri\n\n\nTarım ve gıda şirketleri\nÜretim bölgelerinde kuraklık sıklığı ve iklim değişikliğinin verime olası etkisi\n\n\nEnerji (HES, GES, RES)\nAkım ve yağış eğilimleri, uzun dönemli su potansiyeli\n\n\nSigorta ve finans\nKuraklık ve aşırı yağış olaylarının tekerrür süreleri, iklim riski raporlaması\n\n\nİnşaat ve mühendislik firmaları\nProje sahası için hidrolojik ve iklimsel altlık raporları\n\n\nKalkınma ajansları ve kamu kurumları\nBölgesel kuraklık eylem planlarına bilimsel destek"
+  },
+  {
+    "objectID": "danismanlik.html#neler-teslim-ediyoruz",
+    "href": "danismanlik.html#neler-teslim-ediyoruz",
+    "title": "Danışmanlık",
+    "section": "Neler teslim ediyoruz",
+    "text": "Neler teslim ediyoruz\n\nTeknik rapor: Kullanılan veri, yöntem, bulgular ve önerileri içeren, kurumun karar sürecinde kullanabileceği rapor.\nHarita ve grafikler: Kuraklık risk haritaları, eğilim grafikleri, tekerrür eğrileri.\nVeri setleri: Analizlerde kullanılan ve üretilen, temizlenmiş ve belgelenmiş veriler.\nSunum ve eğitim: Bulguların kurum ekibine sunulması; kuraklık indisleri ve eğilim analizi üzerine uygulamalı eğitim.\nOrtak proje: TÜBİTAK, kalkınma ajansı ve AB çağrıları için ortak proje hazırlama ve yürütme."
+  },
+  {
+    "objectID": "danismanlik.html#nasıl-çalışıyoruz",
+    "href": "danismanlik.html#nasıl-çalışıyoruz",
+    "title": "Danışmanlık",
+    "section": "Nasıl çalışıyoruz",
+    "text": "Nasıl çalışıyoruz\n\nÖn görüşme: İhtiyacınızı ve elinizdeki veriyi konuşuyoruz.\nKapsam ve teklif: Yöntemi, teslim edilecek çıktıları ve takvimi yazılı olarak öneriyoruz.\nAnaliz: Veriyi derleyip analizleri yapıyor, ara sonuçları sizinle paylaşıyoruz.\nRapor ve sunum: Sonuçları rapor halinde teslim edip ekibinize sunuyoruz."
+  },
+  {
+    "objectID": "danismanlik.html#iletişim",
+    "href": "danismanlik.html#iletişim",
+    "title": "Danışmanlık",
+    "section": "İletişim",
+    "text": "İletişim\nDanışmanlık talepleriniz için: Doç. Dr. Musa Eşit, mesit@adiyaman.edu.tr"
   },
   {
     "objectID": "blog.html",
@@ -404,6 +418,13 @@
     "title": "İklim ve Çevre Grubu",
     "section": "Çalışma alanlarımız",
     "text": "Çalışma alanlarımız\n\n\nKuraklık analizi\nSPI ve SPEI indisleri, kuraklık olaylarının süre, şiddet ve yoğunluğu, çok değişkenli (kopula) frekans analizi.\n\n\nTrend ve değişkenlik\nMann-Kendall, Sen eğimi, yenilikçi eğilim analizi (ITA, IPTA) ve kayan pencereli RW-ITA ile yağış, sıcaklık ve akım serilerinde eğilim tespiti.\n\n\nİklim projeksiyonları\nCMIP6 senaryoları, ERA5 yeniden analiz ve CHIRPS yağış verileriyle bölgesel değerlendirmeler.\n\n\nToprak nemi ve akımlar\nAni kuraklık, toprak nemi ve bitki örtüsü tepkisi; düşük/yüksek akımlar ve kuraklık–taşkın geçişleri."
+  },
+  {
+    "objectID": "index.html#türkiyenin-iklimi-nasıl-değişiyor",
+    "href": "index.html#türkiyenin-iklimi-nasıl-değişiyor",
+    "title": "İklim ve Çevre Grubu",
+    "section": "Türkiye’nin iklimi nasıl değişiyor?",
+    "text": "Türkiye’nin iklimi nasıl değişiyor?\n189 meteoroloji istasyonunda 1965’ten bu yana sıcaklık ve yağışın 1991–2020 normalinden ne kadar saptığını, yıllara, mevsimlere ve aylara göre etkileşimli haritada inceleyin.\nİklim haritasını aç"
   },
   {
     "objectID": "index.html#kurumlar-için-danışmanlık",
