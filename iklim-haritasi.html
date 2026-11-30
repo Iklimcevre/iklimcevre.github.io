@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Türkiye iklim haritası: 189 MGM istasyonunda 1965–2025 sıcaklık ve yağış anomalileri ve eğilimleri, yıllara, mevsimlere ve aylara göre.">
+<meta name="description" content="Türkiye iklim ve kuraklık haritası: 189 MGM istasyonunda 1965–2025 sıcaklık ve yağış anomalileri, eğilimleri ve SPI/SPEI kuraklık indeksleri.">
 
 <title>İklim Haritası – İklim ve Çevre Grubu</title>
 <style>
@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-86c4b23823742e8834e64f429d0bee6d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-1af775c86e6653231b31f0526ee512e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,13 +71,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <meta property="og:title" content="İklim Haritası – İklim ve Çevre Grubu">
-<meta property="og:description" content="Türkiye’de sıcaklık ve yağış 1965’ten bu yana nasıl değişti? 189 meteoroloji istasyonunda yıllara, mevsimlere ve aylara göre.">
+<meta property="og:description" content="Türkiye’de sıcaklık, yağış ve kuraklık 1965’ten bu yana nasıl değişti? 189 meteoroloji istasyonunda yıllara, mevsimlere ve aylara göre.">
 <meta property="og:image" content="https://iklimcevre.github.io/img/logo.png">
 <meta property="og:site_name" content="İklim ve Çevre Grubu">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:width" content="1024">
 <meta name="twitter:title" content="İklim Haritası – İklim ve Çevre Grubu">
-<meta name="twitter:description" content="Türkiye’de sıcaklık ve yağış 1965’ten bu yana nasıl değişti? 189 meteoroloji istasyonunda yıllara, mevsimlere ve aylara göre.">
+<meta name="twitter:description" content="Türkiye’de sıcaklık, yağış ve kuraklık 1965’ten bu yana nasıl değişti? 189 meteoroloji istasyonunda yıllara, mevsimlere ve aylara göre.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -157,7 +157,7 @@ ul.task-list li input[type="checkbox"] {
       <h1 class="title">İklim Haritası</h1>
                   <div>
         <div class="description">
-          Türkiye’de sıcaklık ve yağış 1965’ten bu yana nasıl değişti? 189 meteoroloji istasyonunda yıllara, mevsimlere ve aylara göre.
+          Türkiye’de sıcaklık, yağış ve kuraklık 1965’ten bu yana nasıl değişti? 189 meteoroloji istasyonunda yıllara, mevsimlere ve aylara göre.
         </div>
       </div>
                 </div>
@@ -184,18 +184,40 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="column-page">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Sıcaklık ve Yağış</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">Kuraklık (SPI / SPEI)</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
 <div id="iklim-app" data-lang="tr" data-root="iklim/"></div>
 <script src="iklim/iklim.js" defer=""></script>
-<section id="bu-harita-neyi-gösteriyor" class="level2">
-<h2 class="anchored" data-anchor-id="bu-harita-neyi-gösteriyor">Bu harita neyi gösteriyor?</h2>
+<section id="bu-harita-neyi-gösteriyor" class="level3">
+<h3 class="anchored" data-anchor-id="bu-harita-neyi-gösteriyor">Bu harita neyi gösteriyor?</h3>
 <ul>
 <li><strong>Tek yıl:</strong> Seçtiğiniz yıl ve dönemde her istasyonda sıcaklığın ya da yağışın <strong>1991–2020 normalinden</strong> ne kadar saptığını gösterir. Sıcaklık için fark °C, yağış için normale göre yüzde olarak verilir.</li>
 <li><strong>Eğilim 1965–2025:</strong> Her istasyondaki uzun dönemli değişimi <strong>Sen eğimi</strong> ile on yıl başına gösterir. Kalın çerçeveli istasyonlarda eğilim Mann-Kendall testine göre %95 güvenle anlamlıdır.</li>
 <li><strong>Kış</strong>, bir önceki yılın Aralık ayı ile o yılın Ocak ve Şubat aylarından oluşur. Normal yağışı 5 mm’nin altında kalan çok kurak dönemlerde yüzde hesaplanmaz; bu istasyonlar gri gösterilir.</li>
 <li><strong>Türkiye ortalaması</strong>, istasyonların ağırlıksız ortalamasıdır.</li>
 </ul>
-<p><strong>Veri:</strong> Meteoroloji Genel Müdürlüğü (MGM), 189 istasyon, aylık toplam yağış ve ortalama sıcaklık, 1965–2025. Sitede ham ölçümler yer almaz; yalnızca normale göre farklar ve eğilimler gösterilir. Hesaplamalar İklim ve Çevre Grubu tarafından yapılmıştır. Harita sınırı: Natural Earth.</p>
 </section>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div id="kuraklik-app" data-lang="tr" data-root="kuraklik/" data-sinir="iklim/turkiye.json"></div>
+<script src="kuraklik/kuraklik.js" defer=""></script>
+<section id="bu-harita-neyi-gösteriyor-1" class="level3">
+<h3 class="anchored" data-anchor-id="bu-harita-neyi-gösteriyor-1">Bu harita neyi gösteriyor?</h3>
+<ul>
+<li><strong>SPI (Standart Yağış İndisi)</strong> yalnızca yağışa bakar. <strong>SPEI (Standart Yağış-Evapotranspirasyon İndisi)</strong> yağıştan buharlaşma talebini (PET, Hargreaves yöntemi) düşer; sıcaklık arttıkça aynı yağış daha kurak bir SPEI verir.</li>
+<li><strong>Zaman ölçeği</strong>, kaç aylık birikimin hesaba katıldığıdır: 1–3 ay kısa süreli (tarımsal), 6–12 ay uzun süreli (hidrolojik) kuraklığı yansıtır.</li>
+<li><strong>Sınıflar:</strong> −1 ve altı kurak (orta), −1,5 ve altı çok kurak, −2 ve altı aşırı kurak; nemli sınıflar simetriktir.</li>
+<li><strong>Kurak ay sıklığındaki değişim:</strong> Her istasyonda 1996–2025’te kurak geçen ayların oranından 1965–1994’teki oranın çıkarılmasıyla bulunur. Turuncu tonlar kuraklığın sıklaştığını gösterir.</li>
+<li>Dağılımlar her takvim ayı için <strong>1965–1994 referans dönemine</strong> göre kalibre edilmiştir (SPI: gamma, SPEI: log-lojistik). Bu seçim, ısınmanın kuraklık üzerindeki etkisini görünür kılar; ayrıntılar için <a href="https://doi.org/10.1016/j.pce.2026.105032">Physics and Chemistry of the Earth makalemize</a> bakabilirsiniz.</li>
+<li>2025 Aralık için Tmax/Tmin verisi güvenilir olmadığından o aya ait SPEI gösterilmez.</li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+<p><strong>Veri:</strong> Meteoroloji Genel Müdürlüğü (MGM), 189 istasyon, aylık toplam yağış ile ortalama, en yüksek ve en düşük sıcaklık, 1965–2025. Sitede ham ölçümler yer almaz; yalnızca normale göre farklar, eğilimler ve kuraklık indeksleri gösterilir. Hesaplamalar İklim ve Çevre Grubu tarafından yapılmıştır. Harita sınırı: Natural Earth.</p>
 </div>
 
 

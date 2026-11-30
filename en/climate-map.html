@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Climate map of Türkiye: temperature and precipitation anomalies and trends at 189 MGM stations, 1965–2025, by year, season and month.">
+<meta name="description" content="Climate and drought map of Türkiye: temperature and precipitation anomalies and trends, and SPI/SPEI drought indices, at 189 MGM stations, 1965–2025.">
 
 <title>Climate Map – Climate and Environment Group</title>
 <style>
@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-86c4b23823742e8834e64f429d0bee6d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-1af775c86e6653231b31f0526ee512e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,13 +71,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <meta property="og:title" content="Climate Map – Climate and Environment Group">
-<meta property="og:description" content="How have temperature and precipitation changed in Türkiye since 1965? By year, season and month at 189 weather stations.">
+<meta property="og:description" content="How have temperature, precipitation and drought changed in Türkiye since 1965? By year, season and month at 189 weather stations.">
 <meta property="og:image" content="https://iklimcevre.github.io/en/img/logo.png">
 <meta property="og:site_name" content="Climate and Environment Group">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:width" content="1024">
 <meta name="twitter:title" content="Climate Map – Climate and Environment Group">
-<meta name="twitter:description" content="How have temperature and precipitation changed in Türkiye since 1965? By year, season and month at 189 weather stations.">
+<meta name="twitter:description" content="How have temperature, precipitation and drought changed in Türkiye since 1965? By year, season and month at 189 weather stations.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -157,7 +157,7 @@ ul.task-list li input[type="checkbox"] {
       <h1 class="title">Climate Map</h1>
                   <div>
         <div class="description">
-          How have temperature and precipitation changed in Türkiye since 1965? By year, season and month at 189 weather stations.
+          How have temperature, precipitation and drought changed in Türkiye since 1965? By year, season and month at 189 weather stations.
         </div>
       </div>
                 </div>
@@ -184,18 +184,40 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="column-page">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Temperature and Precipitation</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">Drought (SPI / SPEI)</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
 <div id="iklim-app" data-lang="en" data-root="../iklim/"></div>
 <script src="../iklim/iklim.js" defer=""></script>
-<section id="what-the-map-shows" class="level2">
-<h2 class="anchored" data-anchor-id="what-the-map-shows">What the map shows</h2>
+<section id="what-the-map-shows" class="level3">
+<h3 class="anchored" data-anchor-id="what-the-map-shows">What the map shows</h3>
 <ul>
 <li><strong>Single year:</strong> how far temperature or precipitation at each station departed from the <strong>1991–2020 normal</strong> in the selected year and period. Temperature is shown in °C, precipitation as a percentage of normal.</li>
 <li><strong>Trend 1965–2025:</strong> the long-term change at each station as a <strong>Sen’s slope</strong> per decade. Stations with a bold outline have a trend that is significant at 95% by the Mann-Kendall test.</li>
 <li><strong>Winter</strong> combines December of the previous year with January and February. For very dry periods with a normal below 5 mm, no percentage is computed; these stations are shown in grey.</li>
 <li>The <strong>Türkiye mean</strong> is the unweighted mean across stations.</li>
 </ul>
-<p><strong>Data:</strong> Turkish State Meteorological Service (MGM), 189 stations, monthly total precipitation and mean temperature, 1965–2025. The site does not publish the raw measurements, only differences from normal and trends. Calculations by the Climate and Environment Group. Boundary: Natural Earth.</p>
 </section>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div id="kuraklik-app" data-lang="en" data-root="../kuraklik/" data-sinir="../iklim/turkiye.json"></div>
+<script src="../kuraklik/kuraklik.js" defer=""></script>
+<section id="what-the-map-shows-1" class="level3">
+<h3 class="anchored" data-anchor-id="what-the-map-shows-1">What the map shows</h3>
+<ul>
+<li><strong>SPI (Standardized Precipitation Index)</strong> uses precipitation only. <strong>SPEI (Standardized Precipitation-Evapotranspiration Index)</strong> subtracts evaporative demand (PET, Hargreaves method) from precipitation, so the same rainfall gives a drier SPEI as temperatures rise.</li>
+<li>The <strong>timescale</strong> is the number of months accumulated: 1–3 months reflect short-term (agricultural) drought, 6–12 months long-term (hydrological) drought.</li>
+<li><strong>Classes:</strong> −1 and below is moderately dry, −1.5 and below severely dry, −2 and below extremely dry; wet classes are symmetric.</li>
+<li><strong>Change in drought frequency:</strong> at each station, the share of drought months in 1996–2025 minus the share in 1965–1994. Orange shades mean drought has become more frequent.</li>
+<li>Distributions are calibrated for each calendar month against the <strong>1965–1994 reference period</strong> (SPI: gamma, SPEI: log-logistic). This choice makes the effect of warming on drought visible; see our <a href="https://doi.org/10.1016/j.pce.2026.105032">paper in Physics and Chemistry of the Earth</a> for details.</li>
+<li>SPEI is not shown for December 2025 because the Tmax/Tmin data for that month are unreliable.</li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+<p><strong>Data:</strong> Turkish State Meteorological Service (MGM), 189 stations, monthly total precipitation and mean, maximum and minimum temperature, 1965–2025. The site does not publish the raw measurements, only differences from normal, trends and drought indices. Calculations by the Climate and Environment Group. Boundary: Natural Earth.</p>
 </div>
 
 
