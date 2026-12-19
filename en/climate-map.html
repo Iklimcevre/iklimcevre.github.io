@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-82fdc9201aa634a64870c29b7c68190f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-da1690958f1c82ca079f8e35bc4ce6fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,13 +71,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <meta property="og:title" content="Climate Map – Climate and Environment Group">
-<meta property="og:description" content="How have temperature, precipitation and drought changed in Türkiye since 1965? By year, season and month at 189 weather stations.">
+<meta property="og:description" content="How have temperature, precipitation and drought changed in Türkiye since 1965, and how will they change? Station data and CMIP6 climate models.">
 <meta property="og:image" content="https://iklimcevre.github.io/en/img/logo.png">
 <meta property="og:site_name" content="Climate and Environment Group">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:width" content="1024">
 <meta name="twitter:title" content="Climate Map – Climate and Environment Group">
-<meta name="twitter:description" content="How have temperature, precipitation and drought changed in Türkiye since 1965? By year, season and month at 189 weather stations.">
+<meta name="twitter:description" content="How have temperature, precipitation and drought changed in Türkiye since 1965, and how will they change? Station data and CMIP6 climate models.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -157,7 +157,7 @@ ul.task-list li input[type="checkbox"] {
       <h1 class="title">Climate Map</h1>
                   <div>
         <div class="description">
-          How have temperature, precipitation and drought changed in Türkiye since 1965? By year, season and month at 189 weather stations.
+          How have temperature, precipitation and drought changed in Türkiye since 1965, and how will they change? Station data and CMIP6 climate models.
         </div>
       </div>
                 </div>
@@ -185,7 +185,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="column-page">
 <div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Temperature and Precipitation</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">Drought (SPI / SPEI)</a></li></ul>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Temperature and Precipitation</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">Drought (SPI / SPEI)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false">Future (CMIP6)</a></li></ul>
 <div class="tab-content">
 <div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
 <script src="../iklim/alan.js"></script>
@@ -214,6 +214,21 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Change in drought frequency:</strong> at each station, the share of drought months in 1996–2025 minus the share in 1965–1994. Orange shades mean drought has become more frequent.</li>
 <li>Distributions are calibrated for each calendar month against the <strong>1965–1994 reference period</strong> (SPI: gamma, SPEI: log-logistic). This choice makes the effect of warming on drought visible; see our <a href="https://doi.org/10.1016/j.pce.2026.105032">paper in Physics and Chemistry of the Earth</a> for details.</li>
 <li>SPEI is not shown for December 2025 because the Tmax/Tmin data for that month are unreliable.</li>
+</ul>
+</section>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<div id="projeksiyon-app" data-lang="en" data-root="../projeksiyon/" data-sinir="../iklim/turkiye.json"></div>
+<script src="../projeksiyon/projeksiyon.js" defer=""></script>
+<section id="what-the-map-shows-2" class="level3">
+<h3 class="anchored" data-anchor-id="what-the-map-shows-2">What the map shows</h3>
+<ul>
+<li>Projected change in temperature and precipitation in Türkiye relative to 1995–2014 from <strong>CMIP6 climate models</strong> (the model generation used in the IPCC Sixth Assessment Report). Temperature is shown in °C, precipitation in percent.</li>
+<li><strong>Scenarios:</strong> SSP2-4.5 is an intermediate pathway with slowly declining emissions; SSP5-8.5 is a high-emission, fossil-fuel-intensive pathway.</li>
+<li><strong>Periods:</strong> the IPCC near (2021–2040), mid (2041–2060) and long-term (2081–2100) periods.</li>
+<li>Map values are the <strong>median of 12 models</strong>: ACCESS-CM2, BCC-CSM2-MR, CanESM5, CMCC-ESM2, EC-Earth3, GFDL-ESM4, INM-CM5-0, IPSL-CM6A-LR, MIROC6, MPI-ESM1-2-HR, MRI-ESM2-0 and NorESM2-MM. The first member (r1i1p1f1) of each model is used. In <strong>hatched areas</strong> fewer than 80% of models agree on the sign of change, so the result is uncertain.</li>
+<li>The chart shows the Türkiye land mean from 1950 to 2100; the line is the model median and the shading the 10–90% model range.</li>
+<li>Model resolution is roughly 70–280 km; values are linearly interpolated to a 0.25° grid for display. No bias correction is applied, so only changes, not absolute values, are shown. Data: CMIP6, Pangeo/Google Cloud public archive.</li>
 </ul>
 </section>
 </div>

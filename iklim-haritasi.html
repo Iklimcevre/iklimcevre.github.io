@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-82fdc9201aa634a64870c29b7c68190f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-da1690958f1c82ca079f8e35bc4ce6fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,13 +71,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <meta property="og:title" content="İklim Haritası – İklim ve Çevre Grubu">
-<meta property="og:description" content="Türkiye’de sıcaklık, yağış ve kuraklık 1965’ten bu yana nasıl değişti? 189 meteoroloji istasyonunda yıllara, mevsimlere ve aylara göre.">
+<meta property="og:description" content="Türkiye’de sıcaklık, yağış ve kuraklık 1965’ten bu yana nasıl değişti, gelecekte nasıl değişecek? İstasyon verileri ve CMIP6 iklim modelleri.">
 <meta property="og:image" content="https://iklimcevre.github.io/img/logo.png">
 <meta property="og:site_name" content="İklim ve Çevre Grubu">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:width" content="1024">
 <meta name="twitter:title" content="İklim Haritası – İklim ve Çevre Grubu">
-<meta name="twitter:description" content="Türkiye’de sıcaklık, yağış ve kuraklık 1965’ten bu yana nasıl değişti? 189 meteoroloji istasyonunda yıllara, mevsimlere ve aylara göre.">
+<meta name="twitter:description" content="Türkiye’de sıcaklık, yağış ve kuraklık 1965’ten bu yana nasıl değişti, gelecekte nasıl değişecek? İstasyon verileri ve CMIP6 iklim modelleri.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -157,7 +157,7 @@ ul.task-list li input[type="checkbox"] {
       <h1 class="title">İklim Haritası</h1>
                   <div>
         <div class="description">
-          Türkiye’de sıcaklık, yağış ve kuraklık 1965’ten bu yana nasıl değişti? 189 meteoroloji istasyonunda yıllara, mevsimlere ve aylara göre.
+          Türkiye’de sıcaklık, yağış ve kuraklık 1965’ten bu yana nasıl değişti, gelecekte nasıl değişecek? İstasyon verileri ve CMIP6 iklim modelleri.
         </div>
       </div>
                 </div>
@@ -185,7 +185,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="column-page">
 <div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Sıcaklık ve Yağış</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">Kuraklık (SPI / SPEI)</a></li></ul>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Sıcaklık ve Yağış</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">Kuraklık (SPI / SPEI)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false">Gelecek (CMIP6)</a></li></ul>
 <div class="tab-content">
 <div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
 <script src="iklim/alan.js"></script>
@@ -214,6 +214,21 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Kurak ay sıklığındaki değişim:</strong> Her istasyonda 1996–2025’te kurak geçen ayların oranından 1965–1994’teki oranın çıkarılmasıyla bulunur. Turuncu tonlar kuraklığın sıklaştığını gösterir.</li>
 <li>Dağılımlar her takvim ayı için <strong>1965–1994 referans dönemine</strong> göre kalibre edilmiştir (SPI: gamma, SPEI: log-lojistik). Bu seçim, ısınmanın kuraklık üzerindeki etkisini görünür kılar; ayrıntılar için <a href="https://doi.org/10.1016/j.pce.2026.105032">Physics and Chemistry of the Earth makalemize</a> bakabilirsiniz.</li>
 <li>2025 Aralık için Tmax/Tmin verisi güvenilir olmadığından o aya ait SPEI gösterilmez.</li>
+</ul>
+</section>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<div id="projeksiyon-app" data-lang="tr" data-root="projeksiyon/" data-sinir="iklim/turkiye.json"></div>
+<script src="projeksiyon/projeksiyon.js" defer=""></script>
+<section id="bu-harita-neyi-gösteriyor-2" class="level3">
+<h3 class="anchored" data-anchor-id="bu-harita-neyi-gösteriyor-2">Bu harita neyi gösteriyor?</h3>
+<ul>
+<li><strong>CMIP6 iklim modelleri</strong> (IPCC 6. Değerlendirme Raporu’nda kullanılan model kuşağı) ile Türkiye’de sıcaklık ve yağışın 1995–2014 dönemine göre ne kadar değişeceği gösterilir. Sıcaklık için fark °C, yağış için yüzde olarak verilir.</li>
+<li><strong>Senaryolar:</strong> SSP2-4.5 emisyonların bugünkü politikalarla yavaşça azaldığı orta yolu, SSP5-8.5 fosil yakıt kullanımının hızla arttığı yüksek emisyon yolunu temsil eder.</li>
+<li><strong>Dönemler:</strong> IPCC’nin yakın (2021–2040), orta (2041–2060) ve uzak (2081–2100) gelecek dönemleri.</li>
+<li>Haritadaki değer <strong>12 modelin medyanıdır</strong>: ACCESS-CM2, BCC-CSM2-MR, CanESM5, CMCC-ESM2, EC-Earth3, GFDL-ESM4, INM-CM5-0, IPSL-CM6A-LR, MIROC6, MPI-ESM1-2-HR, MRI-ESM2-0 ve NorESM2-MM. Her modelin ilk üyesi (r1i1p1f1) kullanılmıştır. <strong>Taralı alanlarda</strong> modellerin %80’inden azı değişimin yönünde uyuşur; buralarda sonuç belirsizdir.</li>
+<li>Alttaki grafik Türkiye kara alanı ortalamasını 1950–2100 arasında gösterir; çizgi model medyanı, gölge modellerin %10–%90 aralığıdır.</li>
+<li>Modellerin çözünürlüğü yaklaşık 70–280 km’dir; değerler görüntü için 0,25° ızgaraya doğrusal olarak aktarılmıştır. Yan düzeltme (bias correction) uygulanmadığından, mutlak değerler değil yalnızca değişimler gösterilir. Veri: CMIP6, Pangeo/Google Cloud kamu arşivi.</li>
 </ul>
 </section>
 </div>
